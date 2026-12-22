@@ -206,20 +206,24 @@ const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const portrait=(b,cls='')=>`<span class="pt ${cls}"><img src="p-${b}.jpg" alt="${B[b][0]} Mirza">${B[b][1]?'<i class="en">Digitally enhanced</i>':''}</span>`;
 const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
 
-/* sound: small files made by sound.py, played by the browser's own player because that is what phones handle best.
+/* sound: made by sound.py, played by the browser's own player because that is what phones handle best. The short sounds come
+   together in one file, sounds.js: seven separate ones sometimes got stuck in the phone's queue. If it fails it is asked for again.
    Phones allow nothing before the first touch, so the music starts on it. The button says what is really happening. */
-const F={};for(const n of ['music','bat','miss','run','four','six','end']){const e=F[n]=new Audio();e.preload='auto';e.src=`s-${n}.mp3`}
+const F={};for(const n of ['music','bat','miss','run','four','six','end']){const e=F[n]=new Audio();e.preload='auto'}
 F.music.loop=true;
 let on=store('sound')!==false, woken=false;
+const tune=()=>{if(!F.music.src)F.music.src='s-music.mp3'};
+function fetchShort(n){const s=document.createElement('script');s.src='sounds.js'+(n?'?'+n:'');s.onload=()=>{for(const k in SOUNDS)F[k].src=SOUNDS[k];tune()};s.onerror=()=>{tune();if(n<4)setTimeout(()=>fetchShort(n+1),2000*(n+1))};document.head.append(s)}
+fetchShort(0);
 const playing=()=>on&&!F.music.paused;
 const showSnd=()=>{const b=$('#snd');b.textContent=!on?'Sound off':playing()?'Sound on':'Play sound';b.setAttribute('aria-pressed',playing())};
-function music(){if(!on||document.hidden)return;const p=F.music.play();if(p)p.then(showSnd,showSnd)}
+function music(){if(!on||document.hidden)return;if(!F.music.src||F.music.error)F.music.src='s-music.mp3';const p=F.music.play();if(p)p.then(showSnd,showSnd)}
 function wake(){                                  // iPhones let a sound play later only if a touch has started it once
-  if(woken||!on)return;woken=true;
-  for(const n in F){const e=F[n];if(n==='music')continue;e.muted=true;const p=e.play();if(p)p.then(()=>{if(!e.want){e.pause();e.currentTime=0;e.muted=false}},()=>{e.muted=false})}}
-function sfx(n,at=0){setTimeout(()=>{if(!on||document.hidden)return;const e=F[n];e.want=true;e.muted=false;try{e.currentTime=0}catch(x){}const p=e.play();if(p)p.catch(()=>{})},at*1000)}
+  if(!on)return;woken=true;
+  for(const n in F){const e=F[n];if(n==='music'||e.ok||!e.src)continue;e.ok=true;e.muted=true;const p=e.play();if(p)p.then(()=>{if(!e.want){e.pause();e.currentTime=0;e.muted=false}},()=>{e.muted=false;e.ok=false})}}
+function sfx(n,at=0){setTimeout(()=>{const e=F[n];if(!on||document.hidden||!e.src)return;e.want=true;e.muted=false;try{e.currentTime=0}catch(x){}const p=e.play();if(p)p.catch(()=>{})},at*1000)}
 for(const ev of ['play','pause'])F.music.addEventListener(ev,showSnd);
-document.addEventListener('click',e=>{if(!e.target.closest('#snd')&&on&&F.music.paused){wake();music()}},true);
+document.addEventListener('click',e=>{if(!e.target.closest('#snd')&&on){wake();if(F.music.paused)music()}},true);
 document.addEventListener('visibilitychange',()=>{if(document.hidden){for(const n in F)F[n].pause()}else if(woken)music()});
 $('#snd').onclick=()=>{if(playing()){on=false;for(const n in F)F[n].pause()}else{on=true;wake();music();sfx('bat')}store('sound',on);showSnd()};
 try{navigator.mediaSession.metadata=new MediaMetadata({title:'The Second Innings'})}catch(e){}
