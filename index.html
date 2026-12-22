@@ -311,11 +311,13 @@ h1{font:700 clamp(36px,8.4vw,62px)/1.06 var(--board);letter-spacing:.06em;text-t
 .films h3{font:700 22px/1.2 var(--board);letter-spacing:.04em;color:var(--gold-hi);margin-top:16px}
 .films p{color:var(--soft);font-size:16px}
 
-.told{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;margin-top:clamp(28px,4vw,40px);border-block:1px solid var(--line);padding-block:20px}
-.told h3{font:700 22px/1.2 var(--board);letter-spacing:.04em;color:var(--gold-hi)}
-.told p{color:var(--soft);font-size:16px;margin-top:4px}
 
 /* the record books */
+.road.tea{max-width:900px}
+.road.tea li{grid-template-columns:clamp(84px,17vw,168px) minmax(0,1fr);align-items:center;padding-block:18px}
+.road.tea .y{font-size:clamp(46px,8vw,84px);line-height:1;color:var(--gold-hi)}
+.road.tea .m{font-size:clamp(17px,1.9vw,21px)}
+.slip.agree{max-width:580px;margin-top:clamp(28px,4vw,40px)}
 .marks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,6vw,72px);margin-top:clamp(24px,4vw,40px)}
 .marks>div{border-top:1px solid var(--line);padding:22px 0 26px}
 .marks .sm{margin:0}
@@ -662,6 +664,23 @@ h1{font:700 clamp(36px,8.4vw,62px)/1.06 var(--board);letter-spacing:.06em;text-t
     </div>
   </section>
 
+  <section class="room black" id="hundred">
+    <div class="wrap">
+      <p class="sm">Patiala, November 1975</p>
+      <h2>The hundred, as Farook tells it</h2>
+      <ol class="road tea">
+        <li><span class="y">0</span><span class="m"><b>Out first ball.</b> J&amp;K were 129 behind Punjab, and low. Mohi-ud-Din, the captain, and Abdul Rauf made a plan: stay in, and save the match.</span></li>
+        <li><span class="y">87</span><span class="m"><b>The stand with Rauf.</b> Four wickets were down. Out in the middle, the senior man gave him an order: “This time, finish your hundred. Don't let it go.”</span></li>
+        <li><span class="y">97</span><span class="m"><b>Tea.</b> A team-mate handed him a cup. Nerves took over, and all of it went down his clothes.</span></li>
+        <li><span class="y">97</span><span class="m"><b>Still.</b> Three overs, not one run. Punjab had packed the off side and kept bowling there.</span></li>
+        <li><span class="y">101</span><span class="m"><b>Four.</b> He took a ball from outside off stump and hit it over mid&#8209;wicket.</span></li>
+        <li><span class="y">123</span><span class="m"><b>Up on their shoulders.</b> Players and spectators ran on, hugged him and carried him round the ground. It lasted ten minutes, he says.</span></li>
+      </ol>
+      <p class="after">Translated and told in our words from <b>Farook's own account</b> on Humayun Qaisar's YouTube channel, 2022.</p>
+      <article class="slip agree"><p class="wh">What the scorecard says</p><div class="l"><b>Farooq Mirza</b><span>c Balbir Singh b Benjamin</span><i>123</i></div><p>287 minutes, 18 fours. The stand was 87. Punjab needed 139 and were 46 for 3 when time ran out. It says nothing about the tea.</p><button type="button" data-m="1975-11-07">Open the match</button><a href="https://www.youtube.com/watch?v=t_muO5kqZYc" target="_blank" rel="noopener">Watch Farook tell it</a></article>
+    </div>
+  </section>
+
   <section class="room wood" id="honours">
     <div class="wrap">
       <p class="sm">In gold leaf</p>
@@ -808,7 +827,6 @@ h1{font:700 clamp(36px,8.4vw,62px)/1.06 var(--board);letter-spacing:.06em;text-t
         <div><video controls playsinline preload="metadata" poster="poster.jpg" src="dr-farook-mirza.mp4"></video><h3>Cricketer, captain, doctor</h3><p>Farook tells his story. One minute. His voice was made with AI from his own recordings.</p></div>
         <div><video controls playsinline preload="metadata" poster="hero.jpg" src="film.mp4"></video><h3>For Chachu</h3><p>The first short film. 50 seconds. The colour cricket scenes were imagined with AI.</p></div>
       </div>
-      <div class="told"><div><h3>Farook, on camera</h3><p>He looks back on the first hundred. Nine minutes, on Humayun Qaisar's YouTube channel.</p></div><a class="btn" href="https://www.youtube.com/watch?v=t_muO5kqZYc" target="_blank" rel="noopener">Watch on YouTube</a></div>
     </div>
   </section>
 
