@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Second Innings</title>
+<meta name="description" content="How much do you remember? Six questions from the old scorecards of Mohi-ud-Din, Muzaffar, Farook and Mushtaq Mirza.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d110a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23b01c20' stroke='%23c9a24a' stroke-width='2'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Second Innings">
+<meta property="og:description" content="How much do you remember? Six questions from the old scorecards of Mohi-ud-Din, Muzaffar, Farook and Mushtaq Mirza.">
+<meta property="og:url" content="https://mirza-brothers.github.io/second-innings/">
+<meta property="og:image" content="https://mirza-brothers.github.io/second-innings/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d110a">
+<style>
+@font-face{font-family:'Anton';src:url(anton.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Cardo';font-style:italic;src:url(cardo-400-italic.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Cardo';font-weight:400;src:url(cardo-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Cardo';font-weight:700;src:url(cardo-700.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Courier Prime';font-weight:400;src:url(courier-prime-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Courier Prime';font-weight:700;src:url(courier-prime-700.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Inter';font-weight:400 700;src:url(inter.woff2) format('woff2');font-display:swap}
+/* The look is the family page's: gold leaf on dark wood, pavilion green, typed paper. One dark look by choice. */
+:root{color-scheme:dark;--khatam:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23c9a24a' stroke-opacity='.17'%3E%3Cpath d='M28 8 34 14H42V22L48 28 42 34V42H34L28 48 22 42H14V34L8 28 14 22V14H22ZM28 8V0M28 48V56M8 28H0M48 28H56M42 14 56 0M42 42 56 56M14 42 0 56M14 14 0 0M28 20 36 28 28 36 20 28Z'/%3E%3C/svg%3E");--boteh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='22' fill='none' stroke='%23c9a24a' stroke-width='1.2'%3E%3Cpath d='M16 2.500c-4-1.500-6 2-9 5a6.300 6.300 0 1 0 10.600 4.600C18 8.500 13 7 13.500 4.800c.2-1 1.200-1.800 2.500-2.300Z'/%3E%3Cpath d='M11.200 10a3 3 0 1 0 2.600 3' stroke='%23d9552b'/%3E%3Ccircle cx='26' cy='11' r='1.6' fill='%23d9552b' stroke='none'/%3E%3C/svg%3E");--wood:#1d110a;--wood2:#2c1a10;--green:#0c211b;--gold:#c9a24a;--gold-hi:#f0d68c;--gold-it:#d9bd72;--line:rgba(201,162,74,.38);
+ --cream:#f3ecdc;--soft:#c3bcab;--paper:#f4ebda;--rule:#cdbb98;--ink:#1f1a14;--mut:#675846;--ball:#b01c20;
+ --board:Cardo,"Times New Roman",serif;--text:Inter,system-ui,sans-serif;--big:Anton,Impact,"Arial Narrow",sans-serif;--score:"Courier Prime","Courier New",monospace}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--green);color:var(--cream);font:18px/1.5 var(--text);overflow-x:clip}
+h1,h2,h3,p,figure,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+button,a.btn,input,textarea{font:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--gold-hi);outline-offset:3px}
+h1:focus,h2:focus{outline:0}
+.w{width:min(100%,680px);margin:0 auto;padding:0 18px}
+h1,h2{font-family:var(--board);font-weight:700;color:var(--gold-hi);text-wrap:balance}
+.nb{white-space:nowrap}
+.shawl{height:22px;background:var(--boteh) center/32px 22px repeat-x}
+.vista{display:block;width:100%;height:clamp(170px,28vh,270px);margin-top:34px}
+.soft{color:var(--soft)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:12px 18px;border-radius:6px;border:1.5px solid var(--gold);background:none;color:var(--gold-hi);font:600 19px/1.25 var(--text);text-align:center;text-decoration:none}
+.btn.go{background:var(--gold-hi);border-color:var(--gold-hi);color:var(--wood)}
+.btn+.btn{margin-top:12px}
+.link{display:block;width:100%;min-height:48px;background:none;border:0;color:var(--gold-hi);font:500 17px/1.3 var(--text);text-decoration:underline;text-underline-offset:4px;padding:10px}
+header{background:var(--wood);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:56px;gap:10px}
+header button{white-space:nowrap;flex:none;background:none;border:0;color:var(--gold-hi);min-height:48px;padding:0 4px;font:600 16px/1 var(--text)}
+header .home{font:700 18px/1 var(--board)}
+#snd{margin-left:auto}
+header{background:var(--khatam) center/56px,var(--wood)}
+.lamps:not([hidden])+#snd{margin-left:0}
+@media(max-width:560px){.lamps:not([hidden]){gap:7px}}
+.en{position:absolute;right:5px;bottom:4px;font:500 11px/1 var(--text);color:#fff;text-shadow:0 0 3px #000,0 0 3px #000}
+
+/* the start */
+.top{position:relative}
+.top img{display:block;width:100%;height:clamp(190px,32vh,400px);object-fit:cover;object-position:50% 22%}
+.top::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,var(--green))}
+.home-t{position:relative;margin-top:-34px;z-index:1;text-align:center}
+h1{font-size:clamp(42px,11.5vw,68px);line-height:1}
+.home-t p{margin:12px auto 0;max-width:25em}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 30px}
+.four button{padding:0;background:var(--wood2);border:1.5px solid var(--gold);border-radius:50% 50% 6px 6px/31% 31% 6px 6px;overflow:hidden;color:var(--gold-hi);font:700 19px/1.15 var(--board)}
+.pt{display:block;position:relative;aspect-ratio:1/1.08}
+.pt{border-radius:50% 50% 0 0/38% 38% 0 0;overflow:hidden}
+.pt img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.four b{display:flex;align-items:center;justify-content:center;min-height:50px;white-space:nowrap}
+.who-b{padding:20px 0 0;text-align:center}
+.who-b h2{font-size:30px;line-height:1.1}.who-b p{margin:8px auto 16px;max-width:26em}
+@media(max-width:560px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* who is batting */
+.guard{padding-top:28px;padding-bottom:0;text-align:center}
+.guard .pt{width:min(62vw,250px);margin:0 auto 22px;border:2px solid var(--gold);box-shadow:0 0 0 5px var(--green),0 0 0 6px var(--gold)}
+.guard .pt.s{width:min(46vw,170px)}
+.guard h2{font-size:clamp(34px,9vw,48px);line-height:1.05}
+.guard p{margin:12px auto 24px;max-width:24em}
+
+/* the over */
+.lamps{display:flex;gap:9px}
+.lamps svg{flex:none;display:block;width:23px;height:23px;fill:none;stroke:var(--gold);stroke-width:1.3;stroke-linejoin:round}
+.lamps .d{fill:#e8803a;stroke:#f6b867;filter:drop-shadow(0 0 5px rgba(232,128,58,.6))}
+.lamps .n{stroke:var(--cream);stroke-width:1.9}
+.scene{position:relative;height:clamp(150px,24vh,250px);overflow:hidden;background:#33564a}
+.scene svg{display:block;width:100%;height:100%}
+.call{position:absolute;inset:0 0 auto;text-align:center;padding-top:14px;pointer-events:none;color:#fffbe9;text-shadow:0 3px 0 #3a1408,0 0 22px rgba(30,10,0,.6)}
+.call b{display:block;font:400 clamp(52px,16vw,92px)/1 var(--big)}
+.call span{display:inline-block;margin-top:6px;background:rgba(29,17,10,.86);border-radius:4px;padding:5px 12px;font:600 16px/1.3 var(--text);text-shadow:none}
+.leaf{position:absolute;top:-30px;width:20px;height:20px;pointer-events:none}
+.q{padding-top:18px;padding-bottom:28px}
+.q .d{font:italic 400 19px/1.3 var(--board);color:var(--gold-it)}
+.q h2{font-size:clamp(24px,6.3vw,32px);line-height:1.2;margin:4px 0 16px;color:var(--cream)}
+.paper{background:var(--paper);color:var(--ink);font:400 17px/1.35 var(--score);padding:6px 16px;border-radius:2px;box-shadow:0 10px 24px -10px #000}
+.paper li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.25fr) auto;gap:10px;padding:9px 0;align-items:center}
+.paper li+li{border-top:1px dashed var(--rule)}
+.paper li>:empty{display:none}
+.paper li.a{grid-template-columns:minmax(0,1fr)}.paper li.b{grid-template-columns:minmax(0,1.15fr) minmax(0,1.25fr)}.paper li.r{grid-template-columns:minmax(0,1fr) auto}
+.paper li:not(.a):not(.b)>:last-child{font-weight:700;text-align:right}
+.tape{display:inline-block;width:5.2em;max-width:100%;height:1.35em;vertical-align:middle;border-radius:2px;background:repeating-linear-gradient(98deg,#8f1519 0 7px,#a31b1f 7px 14px);box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.ans{font-weight:700;color:var(--ball)}
+.opts{margin-top:18px}
+.opts .btn{color:var(--cream);background:rgba(0,0,0,.22)}
+.opts .btn[disabled]{opacity:.38;text-decoration:line-through;border-style:dashed;cursor:default}
+.hint{margin-top:16px;padding:12px 16px;border:1px solid var(--line);border-radius:6px;background:var(--wood);font-size:18px}
+.hint b{color:var(--gold-hi)}
+.story{margin:18px 0 20px;font:400 21px/1.42 var(--board)}
+
+/* the end */
+.end{padding-top:16px;padding-bottom:6px;text-align:center}
+.end .big{font:400 clamp(84px,27vw,170px)/.98 var(--big);color:var(--gold-hi)}
+.end>p{margin:10px auto 24px;max-width:24em}
+.card{border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:4px;margin:8px 6px 0;background:var(--khatam) center top/56px,linear-gradient(var(--wood2),var(--wood));padding:16px 14px 0;overflow:hidden}
+.card .shawl{margin:12px -14px 0;padding:0;height:30px;border-top:1px solid var(--line);background-color:var(--wood)}
+.card .s{text-wrap:balance}
+.card .pt{width:112px;margin:0 auto 10px;border:2px solid var(--gold);aspect-ratio:1/1.05}
+.card .en{right:4px;bottom:3px;font-size:9px}
+.card h2{font-size:clamp(28px,8vw,38px);line-height:1.05}
+.card .by{font:italic 400 18px/1.3 var(--board);color:var(--gold-it);margin-top:3px;overflow-wrap:anywhere}
+.card .n{font:400 clamp(96px,31vw,150px)/1.02 var(--big);color:var(--cream);margin-top:6px}
+.card .no{font:400 25px/1 var(--big);letter-spacing:.06em;color:var(--gold-hi)}
+.sco{display:flex;justify-content:center;gap:7px;margin:14px 0 12px}
+.sco i{width:36px;height:36px;display:grid;place-content:center;border-radius:50%;background:var(--paper);color:var(--ink);font:700 20px/1 var(--score)}
+.sco i.b{background:var(--gold-hi)}
+.card .t{font:700 24px/1.15 var(--board);color:var(--gold-hi)}
+.card .s{font:400 18px/1.35 var(--board);margin-top:3px}
+.card .f{font:600 13px/1 var(--text);color:var(--gold-it);margin-top:13px}
+.end .tip{margin:18px auto 18px;font-size:17px;max-width:23em}
+.end form{margin-bottom:18px;text-align:left}
+.bd{border:2px solid var(--gold);background:linear-gradient(var(--wood2),var(--wood));padding:4px 18px;text-align:left;margin-bottom:26px}
+.bd li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;align-items:baseline;padding:13px 0;font:400 20px/1.25 var(--board)}
+.bd li+li{border-top:1px solid var(--line)}
+.bd b{color:var(--gold-hi)}
+
+/* who is who */
+.pic{position:relative;overflow:hidden;background:#000}
+.pic .in{position:relative;margin:0 auto}
+.pic img{display:block;width:100%;height:auto}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.pic.tall .in{width:min(100%,38vh);min-width:210px}
+.pic:not(.tall) .in{max-width:min(100%,62vh)}
+@media(max-width:760px){.pic:not(.tall) .in{max-width:none}}
+.face{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:center;margin:18px 0}
+.loupe{width:132px;height:132px;border-radius:50%;border:3px solid var(--gold-hi);background-repeat:no-repeat;background-color:#000}
+.face h2{font-size:clamp(28px,7.5vw,38px);line-height:1.08}
+.face p{margin-top:6px;font-size:16px;line-height:1.4}
+label{display:block;font-weight:600;margin-bottom:8px}
+input,textarea{width:100%;border-radius:6px;border:1.5px solid var(--gold);background:var(--paper);color:var(--ink);padding:14px;font-size:19px}
+input{min-height:58px;margin-bottom:12px}
+textarea{min-height:140px;resize:vertical;line-height:1.4}
+.names{text-align:left;margin:0 0 24px;border-top:1px solid var(--line)}
+.names li{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.names span{display:block;color:var(--soft);font-size:16px}
+dialog{width:min(100% - 24px,560px);max-height:calc(100dvh - 24px);border:2px solid var(--gold);background:var(--wood);color:var(--cream);padding:22px 18px 14px;border-radius:6px}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+dialog h2{font-size:30px;line-height:1.1}
+dialog p{margin:10px 0 16px}
+.note{font-size:16px;color:var(--soft);margin:12px 0 0;text-align:center}
+
+/* the painted ground */
+#bat{transform-box:view-box;transform-origin:306px 131px;transform:rotate(38deg)}
+#arm{transform-box:view-box;transform-origin:66px 121px}
+@media(prefers-reduced-motion:no-preference){
+ .call b{animation:pop .5s cubic-bezier(.2,1.6,.4,1) both}
+ @keyframes pop{from{transform:scale(.3);opacity:0}}
+ .ans{animation:ink .5s both}@keyframes ink{from{opacity:0;letter-spacing:.2em}}
+ .cheer .c{animation:hop .34s ease-out 5 alternate}
+ @keyframes hop{to{transform:translateY(-5px)}}
+ .leaf{animation:fall linear both}
+ .drift{animation:drift 70s linear infinite alternate}@keyframes drift{to{transform:translateX(150px)}}
+ @keyframes fall{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:.9}}
+}
+@media(max-height:640px){.card{padding-top:12px}.card .pt{width:78px;margin-bottom:6px}.card .en{font-size:8px;right:1px}.card .n{font-size:84px}.sco{margin:9px 0 8px}.card .f{margin-top:8px}.card h2{font-size:26px}.card .shawl{margin-top:9px;height:26px}.card .by{font-size:16px}.end{padding-top:8px}}
+@media(max-width:374px){.lamps:not([hidden]){gap:3px}.lamps svg{width:20px;height:20px}header .w{padding:0 12px}header button{padding:0}}
+</style>
+</head>
+<body>
+<header id="bar"><div class="w"><button class="home" id="home" type="button">Home</button><div class="lamps" id="lamps" role="img" hidden></div><button id="snd" type="button" aria-pressed="true">Sound on</button></div></header>
+<main id="m"></main>
+<dialog id="dlg" aria-labelledby="dlg-h">
+ <h2 id="dlg-h">Tell it your way</h2>
+ <p id="dlg-p">The scorecard only has the numbers. Type a few words here, or leave this empty and send a voice note once WhatsApp opens.</p>
+ <label for="tale" id="dlg-l"></label>
+ <textarea id="tale"></textarea>
+ <div style="margin-top:14px"><a class="btn go" id="wa" target="_blank" rel="noopener">Open WhatsApp</a>
+ <button class="btn" id="cp" type="button">Copy the words</button></div>
+ <p class="note" id="dlg-n">You choose who gets it. Nothing is sent until you press send there.</p>
+ <button class="link" id="dlg-x" type="button">Back to the game</button>
+</dialog>
+<script>
+const DATA={"mohi":[{"m":"1961-10-31","k":"plains","d":"31 October 1961 · Delhi","q":"[Your|Mohi-ud-Din's] first match for Jammu & Kashmir. Which famous name batted for Delhi?","o":["Polly Umrigar","The Nawab of Pataudi","Chandu Borde"],"a":1,"h":"He was a prince.","card":["Feroz Shah Kotla||","____|st V Malhotra b Manmohan|51"],"s":"Pataudi made 51 before V Malhotra stumped him. [You were|Mohi-ud-Din was] 6 not out in that first innings.","b":"First match, with Pataudi in the other side"},{"m":"1964-10-09","k":"valley","d":"9 October 1964 · Srinagar","q":"[You|Mohi-ud-Din] opened the batting against Services, and the first wicket put on 158. Who was at the other end?","o":["GL Tikku","Brijender Singh","Abdul Rauf"],"a":2,"h":"He was the captain that day.","card":["Mohiuddin Mirza|b Inder Dev|82","____|b Inder Dev|95","First wicket||158"],"s":"82 for [you|Mohi-ud-Din], 95 for Rauf. In the second innings [you|he] opened again and [were|was] still there at the end, 63 not out.","b":"158 for the first wicket with Abdul Rauf"},{"m":"1970-01-16","k":"plains","d":"16 January 1970 · Patiala","q":"Six for 92 against Punjab, [your|his] best figures. How did the six wickets fall?","o":["All bowled or leg-before","All caught","All stumped"],"a":0,"h":"The fielders could have stayed at home.","card":["MM Mirza|32 overs|6-92","How out|____|"],"s":"Four bowled and two leg-before. No help needed from anybody.","b":"Six for 92 against Punjab"},{"m":"1970-10-09","k":"valley","d":"9 October 1970 · Srinagar","q":"An India spinner made 61 for Delhi, then was leg-before to [you|Mohi-ud-Din]. Who was he?","o":["Erapalli Prasanna","Bishan Bedi","BS Chandrasekhar"],"a":1,"h":"Left arm, and a bright patka.","card":["____|lbw b Mirza|61"],"s":"Bishan Bedi, leg-before. [You|Mohi-ud-Din] opened the batting in that match too, and made 33 and 26.","b":"Bishan Bedi, leg-before"},{"m":"1974-09-11","k":"valley","d":"11 September 1974 · Srinagar","q":"Umesh Kumar of Punjab: caught Mirza, bowled Mirza. [You were|Mohi-ud-Din was] the bowler. Which brother took the catch?","o":["Farook","Muzaffar","Mushtaq"],"a":0,"h":"It was his second season.","card":["Umesh Kumar|c ____ b MM Mirza|13"],"s":"Caught by Farook, off [your|Mohi-ud-Din's] bowling. The scorer needed initials to tell the brothers apart.","b":"Caught Farook, bowled Mohi-ud-Din","t":"F Mirza"},{"m":"1976-10-03","k":"valley","d":"3 October 1976 · Jammu","q":"A boy of 17 was leg-before to [you|Mohi-ud-Din] for nought. Seven years later he lifted the World Cup. Who was he?","o":["Yashpal Sharma","Madan Lal","Kapil Dev"],"a":2,"h":"He bowled fast, and he came from Haryana.","card":["____|lbw b MM Mirza|0"],"s":"Kapil Dev, leg-before for nought. [You were|Mohi-ud-Din was] captain of J&K that day.","b":"Kapil Dev, leg-before for nought"}],"muzaffar":[{"m":"1970-01-23","k":"plains","d":"23 January 1970 · Delhi","q":"[Your|Muzaffar's] first match for Jammu & Kashmir, against Railways. Which brother was already in the side?","o":["Farook","Mushtaq","Mohi-ud-Din"],"a":2,"h":"He took four wickets for 8 runs in it.","card":["No. 5|____|","No. 8|M Mizra|"],"s":"Two brothers in one side for the first time. The scorer even got [your|Muzaffar's] name wrong: M Mizra.","b":"First match, beside Mohi-ud-Din"},{"m":"1974-10-27","k":"plains","d":"27 October 1974 · Delhi","q":"Three Mirzas in one side for the first time. Mohi-ud-Din at five, Farook at six. Where did [you|Muzaffar] bat?","o":["Number three","Number nine","Number eleven"],"a":0,"h":"One wicket down, and in [you go|he goes].","card":["No. ____|Muzaffar Mirza|","No. 5|Mohi-ud-Din Mirza|","No. 6|Farook Mirza|"],"s":"Three, five and six. All three brothers bowled that day as well.","b":"Three Mirzas in one side","t":"3"},{"m":"1977-12-05","k":"plains","d":"5 December 1977 · Delhi","q":"Against Services, and not at the Kotla this time. Where in Delhi was the match?","o":["The Railway Stadium","The Air Force Station","The university ground"],"a":1,"h":"Look up.","card":["Services v J&K||","Played at|____|"],"s":"The Air Force Station. Mohi-ud-Din was in the side too, two places above [you|Muzaffar] in the order.","b":"A match at the Air Force Station"},{"m":"1977-12-14","k":"plains","d":"14 December 1977 · Delhi","q":"[Your|Muzaffar's] best match with the bat, 23 and 31 against Delhi. Which ground was it?","o":["Burlton Park","The Air Force Station","Feroz Shah Kotla"],"a":2,"h":"An old fort stands beside it.","card":["Played at|____|","Muzaffar Mirza|first innings|23","Muzaffar Mirza|second innings|31"],"s":"23 and 31, from number four. Mohi-ud-Din was the next man in, and made 64 in the second innings.","b":"23 and 31 at Feroz Shah Kotla"},{"m":"1977-12-14","k":"plains","d":"14 December 1977 · Delhi","q":"The same match. Vinay Lamba, Delhi's captain, had made 160 when [you|Muzaffar] got him. How was he out?","o":["Bowled","Stumped","Leg-before"],"a":1,"h":"The wicketkeeper did the rest.","card":["V Lamba|____ b Muzaffar Mirza|160"],"s":"Stumped by V Sharma, off [your|Muzaffar's] bowling. The captain walked back.","b":"The Delhi captain, stumped","t":"st V Sharma"},{"m":"1978-10-06","k":"valley","d":"6 October 1978 · Srinagar","q":"Three Mirzas again, at home in Srinagar. For one of them it was the first match. Which brother?","o":["Mushtaq","Farook","Mohi-ud-Din"],"a":0,"h":"He bowled leg-spin.","card":["No. 3|Farook Mirza, captain|","No. 5|Muzaffar Mirza|","No. 10|____|"],"s":"Mushtaq's first match, with Farook as captain and [you|Muzaffar] at number five.","b":"Three brothers in Srinagar"}],"farook":[{"m":"1975-11-07","k":"plains","d":"7 November 1975 · Patiala","q":"The hundred. [You|Farook] made 123, and the fifth wicket put on 87. Who was at the other end?","o":["Abdul Rauf","Sant Singh","Vinod Sharma"],"a":0,"h":"The story goes that he told [you|Farook] to stay calm.","card":["F Mirza|c Balbir Singh b Benjamin|123","____|at the other end|44","Fifth wicket||87"],"s":"Abdul Rauf, who made 44. That is how [you tell it|Farook tells it], and the card agrees on the 87. It was J&K's first Ranji Trophy hundred.","b":"The hundred, 123 at Patiala"},{"m":"1978-09-04","k":"valley","d":"4 September 1978","q":"[Your|Farook's] first match as captain of Jammu & Kashmir. Where was it?","o":["Srinagar","Udhampur","Jammu"],"a":1,"h":"J&K won for the first time on that ground, four years later.","card":["J&K v Services|at ____|","F Mirza, captain|top score|33"],"s":"Udhampur. [You|Farook] top-scored with 33, took two wickets, and J&K drew the match.","b":"Captain for the first time, at Udhampur"},{"m":"1978-10-06","k":"valley","d":"6 October 1978 · Srinagar","q":"[You were|Farook was] captain and took four for 50, [your|his] best figures. The same day a brother played his first match. Which one?","o":["Muzaffar","Mohi-ud-Din","Mushtaq"],"a":2,"h":"He batted at ten, and nobody got him out.","card":["F Mirza, captain|23 overs|4-50","No. 10|____|not out"],"s":"Mushtaq. Muzaffar was there as well, so three brothers were in the field together.","b":"Four for 50, and three brothers in the field"},{"m":"1978-11-08","k":"valley","d":"8 November 1978 · Jammu","q":"[You|Farook] caught a Delhi batsman who would win the World Cup with India in 1983. Who was he?","o":["Roger Binny","Kirti Azad","Sandeep Patil"],"a":1,"h":"His father became chief minister of Bihar.","card":["____|c F Mirza b Kuldip Singh|27"],"s":"Kirti Azad, caught Farook, bowled Kuldip Singh. [You were|Farook was] captain in that match too.","b":"Kirti Azad, caught"},{"m":"1982-12-19","k":"valley","d":"19 December 1982 · Jammu","q":"An India opener, caught behind off [your|Farook's] bowling for 15. Who was he?","o":["Chetan Chauhan","Anshuman Gaekwad","Kris Srikkanth"],"a":0,"h":"He and Sunil Gavaskar once put on 213 at the Oval.","card":["____|c Parvez Kaiser b Farook Mirza|15"],"s":"Chetan Chauhan, Gavaskar's partner for India. Five days later came Udhampur.","b":"Chetan Chauhan, caught behind"},{"m":"1982-12-24","k":"valley","d":"24 December 1982 · Udhampur","q":"The first Ranji Trophy win. [You|Farook] made 48 in a stand of 128. Who was with [you|him]?","o":["Mehboob Iqbal","Parvez Kaiser","Vinod Sharma"],"a":2,"h":"He made 92.","card":["Farook Mirza|c Chander Vijay b Sumant|48","____|c Chavan b Jha|92","Fourth wicket||128"],"s":"Vinod Sharma made 92 and [you|Farook] 48. J&K had waited almost 23 years for that win.","b":"The first win, at Udhampur"}],"mushtaq":[{"m":"1978-10-06","k":"valley","d":"6 October 1978 · Srinagar","q":"[Your|Mushtaq's] first match for Jammu & Kashmir. Who was [your|his] captain?","o":["Mohi-ud-Din","Farook","Muzaffar"],"a":1,"h":"He took four for 50 that day.","card":["J&K v Punjab|captain|____","No. 10|Mushtaq Mirza|"],"s":"Farook. Muzaffar was in the side as well, so there were three brothers in the field.","b":"First match, with Farook as captain"},{"m":"1978-10-06","k":"valley","d":"6 October 1978 · Srinagar","q":"[You|Mushtaq] batted twice in that first match. How did both innings end?","o":["Not out, both times","Run out, both times","Caught, both times"],"a":0,"h":"The bowlers would rather not talk about it.","card":["Mushtaq Mirza|____|7 and 4"],"s":"7 not out and 4 not out, from number ten. Punjab never got [you|him] out.","b":"Not out, both times"},{"m":"1978-10-11","k":"valley","d":"11 October 1978 · Srinagar","q":"The next match, against Haryana. [You|Mushtaq] had batted at number ten. Where did [you|he] go in now?","o":["Number eleven","Number eight","Number six"],"a":2,"h":"Well up the order.","card":["No. ____|Mushtaq Mirza|31*"],"s":"Number six, and [you|he] made 31 not out, the second-highest score of the innings.","b":"Up to number six, and 31 not out","t":"6"},{"m":"1978-10-11","k":"valley","d":"11 October 1978 · Srinagar","q":"Haryana had the man with more Ranji Trophy wickets than anyone. [You|Mushtaq] batted against him. Who was he?","o":["Bishan Bedi","Rajinder Goel","Padmakar Shivalkar"],"a":1,"h":"637 wickets, and never a Test match.","card":["Mushtaq Mirza|st Kapoor b ____|6","Mushtaq Mirza|second innings|31*"],"s":"Rajinder Goel. He got [you|Mushtaq] once, and in the second innings he could not.","b":"Batting against Rajinder Goel"},{"m":"1979-11-05","k":"plains","d":"5 November 1979 · Bhiwani","q":"One brother was in the side with [you|Mushtaq], the only Ranji match the two of [you|them] played together. Which brother?","o":["Farook","Muzaffar","Mohi-ud-Din"],"a":2,"h":"He bowled off-spin.","card":["No. 4|____|","No. 10|Mushtaq Mirza|"],"s":"Mohi-ud-Din. It was his 66th match and [your|Mushtaq's] third.","b":"Side by side with Mohi-ud-Din"},{"m":"1979-11-05","k":"plains","d":"5 November 1979 · Bhiwani","q":"[You were|Mushtaq was] caught for 7 off a Haryana fast bowler whose son would win the World Cup with India. Who was the bowler?","o":["Yograj Singh","Kapil Dev","Chetan Sharma"],"a":0,"h":"The son is Yuvraj.","card":["Mushtaq Mirza|c Sarabjit Singh b ____|7"],"s":"Yograj Singh, Yuvraj's father. In six innings for J&K, only he and Rajinder Goel ever got [you|Mushtaq] out.","b":"Only two bowlers ever got [you|him] out"}]}, FACES=[{"p":14,"f":"nets.jpg","w":1500,"h":2003,"t":"In the nets","c":"1978 is written on the print.","e":1,"men":[[1,0.276,0.254,0.085]]},{"p":3,"f":"three.jpg","w":1600,"h":1055,"t":"Three on the grass","c":"","e":0,"men":[[1,0.261,0.514,0.05],[2,0.435,0.482,0.05],[3,0.589,0.482,0.055]]},{"p":1,"f":"four.jpg","w":1600,"h":1076,"t":"The four brothers, and four more","c":"Second is Muzaffar, third Mohi-ud-Din, sixth Mushtaq, seventh Farook.","e":0,"men":[[1,0.028,0.3,0.05],[4,0.462,0.262,0.045],[5,0.519,0.238,0.04],[8,0.882,0.245,0.05]]},{"p":2,"f":"team.jpg","w":1500,"h":1041,"t":"Walking out","c":"Sixth is Mushtaq.","e":0,"men":[[1,0.12,0.225,0.042],[2,0.188,0.235,0.036],[3,0.302,0.21,0.042],[4,0.442,0.22,0.036],[5,0.52,0.19,0.045],[7,0.782,0.2,0.042],[8,0.912,0.24,0.036]]},{"p":12,"f":"laughing.jpg","w":1500,"h":1056,"t":"Laughing on the field","c":"","e":0,"men":[[1,0.111,0.39,0.04],[2,0.311,0.355,0.04],[3,0.43,0.345,0.036],[8,0.664,0.345,0.036],[10,0.697,0.452,0.036],[11,0.758,0.425,0.04],[12,0.845,0.42,0.045]]}];
+{
+const $=s=>document.querySelector(s), m=$('#m');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('si-'+k));localStorage.setItem('si-'+k,JSON.stringify(v))}catch(e){return null}};
+const calm=matchMedia('(prefers-reduced-motion: reduce)');
+const B={mohi:['Mohi-ud-Din',1],muzaffar:['Muzaffar',0],farook:['Farook',0],mushtaq:['Mushtaq',1]}, IDS=Object.keys(B);
+let me=store('me')||'';                       // the brother who said "that is me", or '' for family
+let busy=false, timer=0;
+const nb=t=>t.replace(/Mohi-ud-Din/g,'<span class="nb">Mohi-ud-Din</span>');   // his name never breaks over two lines
+const say=(t,b)=>nb(t.replace(/\[([^|\]]*)\|([^\]]*)\]/g,(_,x,y)=>me===b?x:y));
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+const portrait=(b,cls='')=>`<span class="pt ${cls}"><img src="p-${b}.jpg" alt="${B[b][0]} Mirza">${B[b][1]?'<i class="en">Digitally enhanced</i>':''}</span>`;
+const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
+
+/* sound: made here, nothing to load */
+let ac, on=store('snd')!==false;
+const showSnd=()=>{$('#snd').textContent=on?'Sound on':'Sound off';$('#snd').setAttribute('aria-pressed',on)};
+$('#snd').onclick=()=>{on=!on;store('snd',on);showSnd();if(on)knock(0)};showSnd();
+function ctx(){if(!on)return null;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac}catch(e){return null}}
+function noise(a,len){const b=a.createBuffer(1,Math.ceil(a.sampleRate*len),a.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return b}
+function knock(at){const a=ctx();if(!a)return;const t=a.currentTime+at+.01;
+  const o=a.createOscillator(),g=a.createGain();o.frequency.setValueAtTime(720,t);o.frequency.exponentialRampToValueAtTime(190,t+.05);g.gain.setValueAtTime(.55,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g).connect(a.destination);o.start(t);o.stop(t+.2);
+  const n=a.createBufferSource(),f=a.createBiquadFilter(),h=a.createGain();n.buffer=noise(a,.05);f.type='bandpass';f.frequency.value=1700;h.gain.setValueAtTime(.5,t);h.gain.exponentialRampToValueAtTime(.001,t+.05);n.connect(f).connect(h).connect(a.destination);n.start(t)}
+function clap(at,len){const a=ctx();if(!a)return;const sr=a.sampleRate,b=a.createBuffer(1,Math.ceil(sr*len),sr),d=b.getChannelData(0);
+  for(let k=0;k<len*110;k++){const s=Math.random()*len,p=Math.floor(s*sr),v=(.25+Math.random()*.6)*Math.sin(Math.PI*Math.min(1,.15+s/len*.85)),n=Math.floor(sr*.012);for(let i=0;i<n&&p+i<d.length;i++)d[p+i]+=(Math.random()*2-1)*v*Math.exp(-i/n*5)}
+  const s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=1300;f.Q.value=.6;g.gain.value=1;s.connect(f).connect(g).connect(a.destination);s.start(a.currentTime+at)}
+
+const SHIKARA=`<path d="M-26 0Q-14 7 0 7T26-1Q16 11 0 11T-26 0Z" fill="#6b3a1d"/><path d="M-9 6V-6M9 6V-6" stroke="#e8c27a" stroke-width="1.200"/><path d="M-13-5Q0-13 13-5L11-3H-11Z" fill="#d9552b"/><path d="M-11-3H11" stroke="#f6cf7a" stroke-width="1.500"/><path d="M-18 4V-3" stroke="#f3ecdc" stroke-width="3" stroke-linecap="round"/><circle cx="-18" cy="-6.500" r="2.200" fill="#80543a"/><path d="M-17-1-25 9" stroke="#e8c27a" stroke-width="1"/>`;
+const LEAF='M12 1.500 13.600 5.500 16 4.300 15.600 8.200 19.200 6 18.900 8.600 22.800 9 20 11.200 22 13.600 17.600 14 18.200 17 14.200 15.600 12.500 17.500V23H11.500V17.500L9.800 15.600 5.800 17 6.400 14 2 13.600 4 11.200 1.200 9 5.100 8.600 4.800 6 8.400 8.200 8 4.300 10.400 5.500Z';
+/* the painted ground: the valley, or a ground in the plains. Drawn, not a photograph, and nobody in particular */
+function scene(k){
+  const v=k==='valley';let s=`<svg viewBox="0 0 400 180" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">${v?'<stop stop-color="#34567c"/><stop offset=".62" stop-color="#e9a36b"/>':'<stop stop-color="#a9783c"/><stop offset=".62" stop-color="#f3cf86"/>'}</linearGradient><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${v?'#4c7d42':'#7d8a3c'}"/><stop offset="1" stop-color="${v?'#234f33':'#4b6430'}"/></linearGradient></defs><rect x="-400" width="1200" height="180" fill="url(#sky)"/>`;
+  if(v)s+='<path d="M-400 100-330 58-280 80-210 42-150 78-90 50-40 74 20 34 58 60 92 40 150 78 205 38 246 64 290 30 348 70 400 46 460 76 530 40 600 74 680 48 800 92V120H-400Z" fill="#5b5f86"/><path d="M20 34 34 46 24 47 14 45 2 50ZM205 38 220 50 208 50 196 52 186 52ZM290 30 306 44 293 43 283 47 272 46ZM-210 42-196 52-222 52ZM530 40 546 50 516 52Z" fill="#fbe9dc"/><path d="M-400 104Q-300 78-200 98T0 92 200 97 400 88 600 96 800 90V122H-400Z" fill="#3d4a5e"/>';
+  else s+='<circle cx="120" cy="46" r="20" fill="#fff0c0"/><path d="M-400 104H800V96L640 92 560 97 470 90H380V74H250V90L160 95 60 90-60 96-200 91Z" fill="#a4743f"/><path d="M244 74 262 62H368L386 74Z" fill="#6d3a22"/><path d="M256 74H262V96H256ZM312 74H318V96H312ZM368 74H374V96H368Z" fill="#f3e3bd"/><path d="M315 62V46L332 51 315 56" fill="#b01c20" stroke="#6d3a22"/>';
+  if(v)s+='<rect x="-400" y="93" width="1200" height="14" fill="#7f9db3"/><path d="M-400 96H800M-400 100H800" stroke="#f0c39a" stroke-opacity=".5" stroke-dasharray="30 26 12 40"/><g class="drift"><g transform="translate(92 92) scale(.62)">'+SHIKARA+'</g></g>';
+  const T=v?['#c4502a','#dd7b32','#a63d24','#e2953f']:['#5f7436','#6f843e','#52682f','#7b8f46'];
+  for(const [x,r,c] of [[-300,24,0],[-250,17,1],[-160,22,2],[-90,19,3],[-20,24,0],[18,17,1],[52,21,2],[150,15,3],[186,20,0],[222,14,1],[404,23,2],[440,17,3],[500,24,0],[570,18,1],[640,23,2],[710,18,3]])
+    s+=`<path d="M${x-2} 106V${100-r}h4V106Z" fill="#3b2415"/><g fill="${T[c]}"><circle cx="${x}" cy="${94-r}" r="${r*.72}"/><circle cx="${x-r*.6}" cy="${98-r*.7}" r="${r*.5}"/><circle cx="${x+r*.6}" cy="${98-r*.7}" r="${r*.5}"/></g>`;
+  s+='<rect x="-400" y="104" width="1200" height="76" fill="url(#gr)"/><path d="M-400 111H800" stroke="#fff7dd" stroke-width="1.6"/>';
+  const P=['#f3ecdc','#b01c20','#dcb35a','#7fa3b8','#f3ecdc','#74506e'];
+  for(let i=0;i<64;i++){const x=-210+i*13+(i*7%5);if(x>60&&x<74)continue;s+=`<g class="c" style="animation-delay:${i*37%200}ms"><path d="M${x-3} 109v-4q3-3 6 0v4Z" fill="${P[i%6]}"/><circle cx="${x}" cy="101.5" r="2.2" fill="#80543a"/></g>`}
+  s+='<path d="M40 158H352L346 167H30Z" fill="#cdb27a"/><path d="M322 164v-23M326 164v-23M330 164v-23" stroke="#fff4d0" stroke-width="2"/>'+
+   /* the bowler */
+   '<g stroke-linecap="round" fill="none"><path d="M66 138 58 160M66 138 77 159" stroke="#f3ecdc" stroke-width="6"/><path d="M66 121V139" stroke="#fffaf0" stroke-width="10"/><path d="M66 121 78 128" stroke="#fffaf0" stroke-width="4"/><path id="arm" d="M66 121 56 108" stroke="#fffaf0" stroke-width="4"/></g><circle cx="67" cy="110" r="5.4" fill="#80543a"/><path d="M61.500 109a5.600 5.600 0 0 1 11 0Z" fill="#1c1410"/>'+
+   /* the batsman */
+   '<g stroke-linecap="round" fill="none"><path d="M308 143 314 163M306 143 297 163" stroke="#e6dcc4" stroke-width="8"/><path d="M299 151 296 163M312 152 314.500 163" stroke="#fffaf0" stroke-width="7"/><path d="M309 126 307 143" stroke="#fffaf0" stroke-width="13"/></g><path d="M302 133q6 3 12 0" stroke="#7a1a1c" stroke-width="2" fill="none"/><circle cx="305" cy="114" r="6.200" fill="#80543a"/><path d="M298.600 113a6.500 6.500 0 0 1 13 0Zm0 0-5 1.500 6 1Z" fill="#7a1a1c"/>'+
+   '<g id="bat"><path d="M309 124 299 135" stroke="#fffaf0" stroke-width="5" stroke-linecap="round"/><circle cx="298" cy="136" r="2.800" fill="#f3e3bd"/><path d="M298 136 296 143" stroke="#4a2b16" stroke-width="2.400"/><path d="M293.500 142h5.500l-1 21h-5.500Z" fill="#e8c27a" stroke="#8a5a28" stroke-width=".8"/></g>'+
+   '<g id="ball" opacity="0"><circle r="3.600" fill="#c2181d"/><path d="M-2.500-2.500Q0 0-2.500 2.500" stroke="#ffd9c9" stroke-width=".8" fill="none"/></g></svg>';
+  return `<div class="scene" id="sc">${s}<div class="call" id="call" role="status"></div></div>`}
+
+/* Kashmir at dusk: mountains, a houseboat, a shikara and a chinar. A drawing. */
+function vista(){return `<svg class="vista" viewBox="0 0 400 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="v1" x2="0" y2="1"><stop stop-color="#0c211b"/><stop offset=".42" stop-color="#4c4a6b"/><stop offset="1" stop-color="#f0a56a"/></linearGradient><linearGradient id="v2" x2="0" y2="1"><stop stop-color="#d99870"/><stop offset=".35" stop-color="#5b6a86"/><stop offset="1" stop-color="#12302f"/></linearGradient></defs>
+ <rect x="-500" width="1400" height="112" fill="url(#v1)"/><path d="M-500 100-420 62-350 84-270 50-190 82-110 52-50 78 14 40 60 66 104 46 158 80 214 44 258 68 304 36 360 76 420 48 490 80 570 46 650 78 740 52 900 96V112H-500Z" fill="#4b5078"/><path d="M14 40 30 53 18 51 8 55-3 51ZM214 44 230 54 216 54 198 56ZM304 36 322 50 306 48 296 53 284 50ZM-270 50-252 60-290 60ZM570 46 588 58 550 58Z" fill="#fbe9dc"/><path d="M-500 104Q-380 84-260 98T-40 94 160 99 340 92 560 98 900 92V113H-500Z" fill="#2c3b4b"/>
+ <rect x="-500" y="111" width="1400" height="80" fill="url(#v2)"/><g stroke="#ffd9ae" stroke-opacity=".45" stroke-linecap="round"><path d="M20 124H74M130 131H210M250 122H290M60 146H120M190 152H280M-90 138H-20M430 134H520M-260 126H-180M600 128H680"/></g>
+ <g transform="translate(262 95)"><path d="M0 14H92L86 22H7Z" fill="#4a2814"/><path d="M8 1H80V14H8Z" fill="#8a5228"/><path d="M4-2H84L80 2H8Z" fill="#5b3017"/><g fill="#ffd98a"><path d="M14 5h7v6h-7ZM26 5h7v6h-7ZM38 5h7v6h-7ZM50 5h7v6h-7ZM62 5h7v6h-7Z"/></g><path d="M7 24H86" stroke="#ffd98a" stroke-opacity=".5" stroke-width="2" stroke-dasharray="7 5"/></g>
+ <g class="drift"><g transform="translate(92 148) scale(1.350)"><ellipse cx="0" cy="13" rx="25" ry="2.500" fill="#0c211b" opacity=".45"/>${SHIKARA}</g></g>
+ <path d="M-500 178Q-100 168 120 181T420 172 900 178V191H-500Z" fill="#0a1a15"/>
+ ${[[368,62,15,-20],[388,78,17,30],[352,82,13,75],[376,98,16,-45],[396,52,13,10],[340,66,11,130],[386,112,12,-90],[356,104,11,20]].map(([x,y,s,a],i)=>`<path d="${LEAF}" fill="${['#c4502a','#e08a35','#a63d24','#d9692f'][i%4]}" transform="translate(${x} ${y}) rotate(${a}) scale(${s/9}) translate(-12 -11)"/>`).join('')}</svg>`}
+
+function bowl(how,done){                       // how: 4, 6, 2 or 0 (past the bat)
+  const ball=$('#ball'),bat=$('#bat'),arm=$('#arm');
+  if(calm.matches||!ball||!ball.animate){if(how)knock(0);done();return}
+  const at=(x,y,s=1)=>`translate(${x}px,${y}px) scale(${s})`;
+  arm.animate([{transform:'rotate(0)'},{transform:'rotate(80deg)'}],{duration:260,easing:'ease-in',fill:'forwards'});
+  const pre=[{transform:at(72,104),opacity:1,offset:0},{transform:at(236,160),opacity:1,offset:.62},{transform:how?at(290,150):at(300,140),opacity:1,offset:.82},{transform:how?at(290,150):at(430,118),opacity:1,offset:1}];
+  ball.animate(pre,{duration:how?560:760,delay:170,fill:'both'});
+  bat.animate([{transform:'rotate(38deg)'},{transform:'rotate(62deg)',offset:.45},{transform:`rotate(${how?-6:20}deg)`,offset:.78},{transform:`rotate(${how===2?70:how?128:40}deg)`}],{duration:900,easing:'ease-out',fill:'forwards'});
+  if(!how){timer=setTimeout(done,760);return}
+  knock(.64);
+  timer=setTimeout(()=>{
+    const k=how===6?[{transform:at(290,150)},{transform:at(190,-34,1.3),easing:'ease-in',offset:.5},{transform:at(96,58,.5)}]:how===4?[{transform:at(290,150)},{transform:at(212,118,.8),offset:.45},{transform:at(120,109,.5)}]:[{transform:at(290,150)},{transform:at(232,134,.85)}];
+    ball.animate(k,{duration:how===6?1150:how===4?620:700,easing:how===6?'ease-out':'linear',fill:'forwards'});
+    timer=setTimeout(done,how===6?820:380)},640)}
+
+function cheer(k,n){
+  const sc=$('#sc');clap(0,n===6?2.6:1.7);if(!sc||calm.matches)return;sc.classList.add('cheer');
+  const c=k==='valley'?['#d9552b','#e88a35','#b53a22','#f0b04c']:['#f0a63a','#f7cf5e','#e27a2b','#fff0b5'],h=sc.offsetHeight+60;
+  for(let i=0;i<(n===6?26:16);i++){const e=document.createElement('i');e.className='leaf';e.style.cssText=`left:${Math.random()*100}%;--x:${Math.random()*90-45}px;--y:${h}px;--r:${Math.random()*700-350}deg;animation-duration:${1.5+Math.random()*1.5}s;animation-delay:${Math.random()*.7}s`;
+    e.innerHTML=k==='valley'?`<svg viewBox="0 0 24 24" fill="${c[i%4]}"><path d="${LEAF}"/></svg>`:`<svg viewBox="0 0 24 24" fill="${c[i%4]}"><path d="M12 5q6 2 5 8t-6 6q-5-4-4-9t5-5Z"/></svg>`;
+    e.addEventListener('animationend',()=>e.remove());sc.append(e)}}
+
+/* screens */
+function home(){m.innerHTML=`<div class="top"><img src="four.jpg" alt="Black-and-white photograph of eight men side by side, most in cricket whites. Second from the left is Muzaffar, third Mohi-ud-Din, sixth Mushtaq and seventh Farook."></div>
+ <div class="w"><div class="home-t"><h1 tabindex="-1">The Second Innings</h1><p>Six questions from the old scorecards. No clock, and nobody is ever out. Whose over is it?</p></div>
+ <div class="four">${IDS.map(b=>`<button type="button" data-go="${b}">${portrait(b)}<b>${B[b][0]}</b></button>`).join('')}</div>
+ <div class="shawl"></div><div class="who-b"><h2>Who is who?</h2><p class="soft">Old photographs with faces nobody has named yet. Do you know them?</p><button class="btn" type="button" data-go="faces">Look at the faces</button></div></div>${vista()}`}
+function guard(b){const n=B[b][0];m.innerHTML=`<div class="w guard">${portrait(b)}<h2 tabindex="-1">${n}’s over</h2><p>Six balls, all from matches he played in. Who is batting?</p>
+ <button class="btn go" type="button" data-me="${b}">I am ${n}</button><button class="btn" type="button" data-me="">I am family or a friend</button></div>${vista()}`}
+/* runs: 4 for remembering first time, 6 on the last ball, 2 the second time, 1 when the scorecard tells. Every over is out of 26. */
+let runs=store('runs')||{};
+const add=(b,i,n)=>{const o=runs[b]||(runs[b]=[]);if(!o[i]){o[i]=n;store('runs',runs)}};
+const VERDICT=[[26,'Every ball remembered','The scorer has put down his pencil to clap.'],[18,'In beautiful touch','The bowlers are asking when tea is.'],[12,'Well set now','The eye is in, and the stories are coming.'],[0,'Carried the bat','The best stories are still to come.']];
+const WORDS=[['FOUR!','Through the covers.'],['SHABASH!','Straight past the bowler.'],['FOUR!','Nobody moved.'],['WAH WAH!','Off the middle of the bat.'],['FOUR!','All along the ground.'],['SIX!','Gone, over the trees.']];
+function paper(q,b,open){return '<ul class="paper">'+q.card.map(l=>`<li class="${(s=>s[2]?s[1]?'':'r':s[1]?'b':'a')(l.split('|'))}">`+l.split('|').map(c=>'<span>'+nb(esc(c)).replace('____',open?`<span class="ans">${esc(q.t||q.o[q.a])}</span>`:'<span class="tape" role="img" aria-label="hidden"></span>')+'</span>').join('')+'</li>').join('')+'</ul>'}
+function ball(b,i){const q=DATA[b][i];let miss=0;
+  m.innerHTML=scene(q.k)+`<div class="w q"><p class="d">${q.d}</p><h2 tabindex="-1">${say(q.q,b)}</h2><div id="pp">${paper(q,b,false)}</div><div id="rest"><div class="opts">${q.o.map((o,j)=>`<button class="btn" type="button" data-o="${j}">${o}</button>`).join('')}</div></div></div>`;
+  const call=(w,t)=>{$('#call').innerHTML=`<b>${w}</b><span>${t}</span>`};
+  const open=()=>{lamps(b,i,true);$('#pp').innerHTML=paper(q,b,true);
+    $('#rest').innerHTML=`<p class="story">${say(q.s,b)}</p><button class="btn go" type="button" id="nx">${i<5?'Next ball':'End of the over'}</button><button class="link" type="button" id="tl">I remember it differently, or I have a story</button>`;
+    $('#nx').onclick=()=>go(i<5?`${b}-${i+2}`:`${b}-end`);
+    $('#tl').onclick=()=>tell(`${q.d}. ${q.b.replace(/\[[^|]*\|([^\]]*)\]/g,'$1')}`,`${b}-${i+1}`);
+    $('#nx').focus({preventScroll:true});scrollTo({top:0,behavior:calm.matches?'auto':'smooth'})};
+  $('#rest').onclick=e=>{const t=e.target.closest('[data-o]');if(!t||busy||t.disabled)return;busy=true;ctx();$('#call').textContent='';scrollTo({top:0,behavior:calm.matches?'auto':'smooth'});
+    if(+t.dataset.o===q.a){const n=miss?2:i===5?6:4;bowl(n,()=>{busy=false;add(b,i,n);const w=miss?['WELL RUN!','Good memory. Got there.']:WORDS[i];call(...w);cheer(q.k,n);open()})}
+    else{miss++;bowl(0,()=>{busy=false;if(miss<2){call('NOT OUT!','Past the bat. Have another look.');t.disabled=true;
+        const h=document.createElement('p');h.className='hint';h.setAttribute('role','status');h.innerHTML='<b>A little help.</b> '+say(q.h,b);$('.opts').before(h)}
+      else{add(b,i,1);call('QUICK SINGLE!','The scorecard helped you across.');open()}})}}}
+function end(b){const n=B[b][0],o=runs[b]||[];if([0,1,2,3,4,5].some(i=>!o[i])){go(b);return}
+ const sum=o.reduce((x,y)=>x+y,0),v=VERDICT.find(x=>sum>=x[0]),mine=me===b,by=()=>mine?'My own over':`Played by ${(store('by')||'').trim()||'family'}`;
+ m.innerHTML=`<div class="w end"><div class="card">${portrait(b)}<h2 tabindex="-1">${nb(n)}${mine?' Mirza':'’s over'}</h2><p class="by" id="by">${esc(by())}</p>
+ <p class="n">${sum}</p><p class="no">NOT OUT</p><div class="sco" role="img" aria-label="Runs from each ball: ${o.join(', ')}">${o.map(x=>`<i class="${x>3?'b':''}">${x}</i>`).join('')}</div>
+ <p class="t">${v[1]}</p><p class="s">${v[2]}</p><p class="f">The Second Innings</p><div class="shawl"></div></div>
+ <p class="tip">Take a screenshot of this board and send it to the family.</p>
+ ${mine?'':`<form id="bf" autocomplete="off"><label for="byn">Your name on the board</label><input id="byn" maxlength="24" value="${esc(store('by')||'')}"></form>`}
+ <h2 style="font-size:27px;margin:10px 0 14px">${mine?'Six days of your own cricket':`Six days of ${nb(n)}’s cricket`}</h2>
+ <ul class="bd">${DATA[b].map(q=>`<li><b>${q.m.slice(0,4)}</b><span>${say(q.b,b)}</span></li>`).join('')}</ul>
+ <button class="btn go" type="button" id="tl">${mine?'Tell us about one of these days':'Send a story about one'}</button><button class="btn" type="button" data-go="faces">Who is who?</button><button class="btn" type="button" data-go="${b}">Bat again</button><button class="btn" type="button" data-go="home">Another brother’s over</button></div>${vista()}`;
+  if(!mine){$('#byn').oninput=()=>{store('by',$('#byn').value);$('#by').textContent=by()};$('#bf').onsubmit=e=>{e.preventDefault();$('#byn').blur();scrollTo({top:0})}}
+  $('#tl').onclick=()=>tell(`${n}’s matches`,b+'-end');clap(0,2.4)}
+
+/* a story, or a different memory: it goes only where the person sends it */
+let key='',about='';
+const taleText=()=>`The Second Innings\n${about}\n\n${$('#tale').value.trim()||'I will tell it in a voice note:'}`;
+const setWa=()=>{$('#wa').href=wa(taleText())};
+function tell(a,k){about=a;key='tale-'+k;$('#dlg-l').textContent=a;$('#tale').value=store(key)||'';$('#cp').textContent='Copy the words';setWa();$('#dlg').showModal()}
+$('#tale').oninput=()=>{store(key,$('#tale').value);setWa()};
+$('#dlg-x').onclick=()=>$('#dlg').close();
+async function copy(t,btn){try{await navigator.clipboard.writeText(t);btn.textContent='Copied'}catch(e){btn.textContent='Copying is blocked here. Press and hold the words instead.'}}
+$('#cp').onclick=()=>copy(taleText(),$('#cp'));
+
+/* who is who */
+const MEN=FACES.flatMap(p=>p.men.map(x=>({p,n:x[0],x:x[1],y:x[2],r:x[3],id:p.p+'-'+x[0]})));
+const ORD=['','First','Second','Third','Fourth','Fifth','Sixth','Seventh','Eighth','Ninth','Tenth','Eleventh','Twelfth'];
+const where=f=>f.p.men.length===1&&f.p.p===14?'':ORD[f.n]+' from the left';
+function faces(i){const f=MEN[i],p=f.p,nm=store('names')||{},R=f.r*p.w,cx=f.x*p.w,cy=f.y*p.h,z=66/(R*1.05);
+  m.innerHTML=`<div class="pic${p.h>p.w?' tall':''}"><div class="in"><img src="${p.f}" width="${p.w}" height="${p.h}" alt="Photograph: ${p.t}"><svg viewBox="0 0 ${p.w} ${p.h}" aria-hidden="true"><path fill="#000" fill-opacity=".5" fill-rule="evenodd" d="M0 0H${p.w}V${p.h}H0ZM${cx-R} ${cy}a${R} ${R} 0 1 0 ${2*R} 0a${R} ${R} 0 1 0 ${-2*R} 0Z"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#f0d68c" stroke-width="${p.w/170}"/></svg>${p.e?'<i class="en">Digitally enhanced</i>':''}</div></div>
+  <div class="w q" style="padding-top:2px"><div class="face"><div class="loupe" role="img" aria-label="The face, larger" style="background-image:url(${p.f});background-size:${p.w*z}px ${p.h*z}px;background-position:${63-cx*z}px ${63-cy*z}px"></div><div><h2 tabindex="-1">Who is he?</h2><p class="soft">${[p.t+'.',where(f)&&where(f)+'.',nb(p.c)].filter(Boolean).join(' ')}</p></div></div>
+  <form id="ff" autocomplete="off"><label for="nm">His name, or anything you remember</label><input id="nm" maxlength="160" value="${esc(nm[f.id]||'')}"><button class="btn go" type="submit">Save and next</button><button class="btn" type="button" id="ns">Not sure</button></form>
+  <button class="link" type="button" id="fin">Stop here and send the names</button><p class="note">Face ${i+1} of ${MEN.length}. If anyone would rather not be shown, say so and it comes down.</p></div>`;
+  const nx=()=>go(i+1<MEN.length?'faces-'+(i+2):'faces-end'),keep=()=>{const o=store('names')||{},v=$('#nm').value.trim();if(v)o[f.id]=v;else delete o[f.id];store('names',o);mem=o};
+  $('#nm').oninput=keep;$('#ff').onsubmit=e=>{e.preventDefault();keep();nx()};$('#ns').onclick=nx;$('#fin').onclick=()=>{keep();go('faces-end')}}
+let mem={};
+function facesEnd(){const nm=store('names')||mem,k=MEN.filter(f=>nm[f.id]),t='Who is who?\n'+k.map(f=>`${f.p.t}${where(f)?', '+where(f).toLowerCase():''} (${f.id}): ${nm[f.id]}`).join('\n');
+  m.innerHTML=`<div class="w end"><h2 tabindex="-1" style="font-size:44px;line-height:1.05">${k.length?(k.length===1?'One name found':k.length+' names found'):'No names yet'}</h2><p>${k.length?'Send them, and the photographs can have their names back.':'Even one name helps. You can come back any time.'}</p>
+  ${k.length?`<ul class="names">${k.map(f=>`<li><b>${esc(nm[f.id])}</b><span>${f.p.t}${where(f)?', '+where(f).toLowerCase():''}</span></li>`).join('')}</ul><a class="btn go" target="_blank" rel="noopener" href="${esc(wa(t))}">Send the names on WhatsApp</a><button class="btn" type="button" id="cn">Copy the names</button><p class="note" style="margin-bottom:18px">You choose who gets them. Nothing is sent until you press send there.</p>`:''}
+  <button class="btn" type="button" data-go="faces">Look at the faces again</button><button class="btn" type="button" data-go="home">Back to the four brothers</button></div>`;
+  if(k.length)$('#cn').onclick=e=>copy(t,e.target)}
+
+function lamps(b,i,done){const l=$('#lamps');l.hidden=false;l.setAttribute('aria-label',`Ball ${i+1} of 6`);l.innerHTML=[0,1,2,3,4,5].map(j=>`<svg viewBox="0 0 24 24" class="${j<i||(j===i&&done)?'d':j===i?'n':''}"><path d="${LEAF}"/></svg>`).join('')}
+let first=true;
+function route(){clearTimeout(timer);busy=false;if($('#dlg').open)$('#dlg').close();
+  const [a,n]=location.hash.slice(1).split('-');$('#lamps').hidden=true;$('#home').hidden=false;
+  if(B[a]){if(n==='end')end(a);else if(/^[1-6]$/.test(n)){lamps(a,n-1);ball(a,n-1)}else guard(a)}
+  else if(a==='faces'){if(n==='end')facesEnd();else faces(Math.min(MEN.length,Math.max(1,parseInt(n)||1))-1)}
+  else{home();$('#home').hidden=true}
+  scrollTo(0,0);if(!first)m.querySelector('[tabindex="-1"]')?.focus({preventScroll:true});first=false}
+m.addEventListener('click',e=>{const g=e.target.closest('[data-go]'),w=e.target.closest('[data-me]');
+  if(g){ctx();go(g.dataset.go)}else if(w){me=w.dataset.me;store('me',me);delete runs[location.hash.slice(1).split('-')[0]];store('runs',runs);ctx();go(location.hash.slice(1).split('-')[0]+'-1')}});
+$('#home').onclick=()=>go('home');
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
