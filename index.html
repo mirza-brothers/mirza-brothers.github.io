@@ -347,8 +347,8 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
 .how{margin-top:12px;padding-left:1.3em;max-width:44em;color:var(--soft)}
 .how li{margin-top:10px;padding-left:4px}.how b{color:var(--cream);font-weight:600}.how li::marker{color:var(--gold-hi)}
 @media(max-width:820px){.gr{grid-template-columns:minmax(0,1fr)}.map{max-width:360px;margin-inline:auto}.hang{grid-template-columns:repeat(2,minmax(0,1fr))}.runs{gap:5px}.runs u{width:7px;height:22px}}
-#spell .nx{margin-top:28px}
-#spell .hb{margin-top:clamp(28px,5vw,56px)}
+#best .nx{margin-top:28px}
+#best .hb{margin-top:clamp(28px,5vw,56px)}
 #spell .lede.end{margin-top:clamp(32px,5vw,56px)}
 .road.tea{max-width:900px}
 .road.tea li{grid-template-columns:clamp(84px,17vw,168px) minmax(0,1fr);align-items:center;padding-block:18px}
@@ -451,6 +451,12 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
 @media(max-width:480px){.board .sm{letter-spacing:.07em;font-size:13.5px;white-space:nowrap}.mc-r{grid-template-columns:minmax(0,1fr) 8.3ch 10.3ch;gap:5px}.mc-r b small{width:16px;height:16px;margin-left:3px;font-size:11px}.hb .nm{font-size:15.5px;letter-spacing:.015em}}
 @media(max-width:380px){.go-walk{padding-inline:15px;gap:9px;white-space:nowrap}}
 @media(max-width:345px){.board .sm{white-space:normal}.go-walk{font-size:16px}.go-walk small{font-size:14px}}
+/* the full record, closed until it is asked for */
+.go-walk.rec-go{margin:clamp(24px,4vw,36px) 0 0}
+.inside{list-style:none;padding:0;margin:clamp(22px,4vw,34px) 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 clamp(20px,4vw,44px)}
+.inside a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font:700 18px/1.25 var(--board);color:var(--gold-hi);text-decoration:none}
+.inside a:hover{color:var(--gold-pale)}
+.shut{padding-block:clamp(28px,5vw,48px);text-align:center}
 </style>
 </head>
 <body>
@@ -459,7 +465,7 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
   <div class="wrap">
     <a class="brand" href="#board">The Mirza Brothers</a>
     <div class="links" id="links">
-      <a href="#board">Board</a><a href="#brothers">Brothers</a><a href="#run">Every match</a><a href="#together">Three in one XI</a><a href="#club">People</a><a href="#stories">Stories</a><a href="#honours">Honours</a><a href="#lines">Ten lines</a><a href="#udhampur">Udhampur</a><a href="#road">Long road</a><a href="#films">Films</a>
+      <a href="#board">Board</a><a href="#brothers">Brothers</a><a href="#hundred">The hundred</a><a href="#wall">Photographs</a><a href="#films">Films</a><a href="#record">Full record</a><a href="#run" data-deep hidden>Every match</a><a href="#people" data-deep hidden>People</a><a href="#stories" data-deep hidden>Stories</a><a href="#honours" data-deep hidden>Honours</a><a href="#udhampur" data-deep hidden>First win</a><a href="#road" data-deep hidden>Long road</a>
     </div>
   </div>
 </nav>
@@ -623,47 +629,22 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
   <section class="room black" id="spell">
     <div class="wrap">
       <p class="sm">Courage, 1961 to 1979</p>
-      <h2>Mohi-ud-Din kept coming back</h2>
-      <p class="lede">J&amp;K lost 61 of the 68 matches he played, and drew the other seven. There was never a win to show for it. <b>He picked up the ball and came back, for eighteen years.</b></p>
+      <h2>Mohi-ud-Din, sixty matches in a row</h2>
+      <p class="lede">From November 1963 to September 1978, Jammu &amp; Kashmir did not play a Ranji Trophy match without him. <b>He was the first to take 100 wickets for the state.</b></p>
       <div class="marks">
-        <div><p class="sm">Matches in a row</p><b>60</b><span>From November 1963 to September 1978 he did not miss a single Ranji Trophy match J&amp;K played.</span></div>
-        <div><p class="sm">Balls bowled</p><b>8,000+</b><span>Over 1,340 overs of off&#8209;spin for Jammu &amp; Kashmir.</span></div>
+        <div><p class="sm">Matches in a row</p><b>60</b><span>Almost fifteen years without missing one.</span></div>
+        <div><p class="sm">Wickets</p><b>103</b><span>From more than 8,000 balls of off&#8209;spin.</span></div>
       </div>
+      <h3 class="cap">Every wicket he took, season by season</h3>
+      <ol class="balls" aria-label="Mohi-ud-Din's wickets in each season"><li><span>1961–62</span><i aria-hidden="true"></i><b>0</b></li><li><span>1963–64</span><i aria-hidden="true"><u></u></i><b>1</b></li><li><span>1964–65</span><i aria-hidden="true"><u></u></i><b>1</b></li><li><span>1965–66</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>13</b></li><li><span>1966–67</span><i aria-hidden="true"><u></u></i><b>1</b></li><li><span>1968–69</span><i aria-hidden="true"><u></u><u></u><u></u><u></u></i><b>4</b></li><li><span>1969–70</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>18</b></li><li><span>1970–71</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>16</b></li><li><span>1972–73</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>7</b></li><li><span>1973–74</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>12</b></li><li><span>1974–75</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>8</b></li><li><span>1975–76</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>8</b></li><li><span>1976–77</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u></i><b>5</b></li><li><span>1977–78</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u></i><b>5</b></li><li><span>1978–79</span><i aria-hidden="true"><u></u><u></u><u></u></i><b>3</b></li><li><span>1979–80</span><i aria-hidden="true"><u></u></i><b>1</b></li></ol>
       <h3 class="cap">Three hard days</h3>
       <ol class="road tea">
         <li><span class="y">63*</span><span class="m"><b>Srinagar, 1964.</b> He opened the batting, and ten wickets fell around him. He was still there at the end, with 63 of the side's 141. Cricket calls it carrying your bat.</span></li>
         <li><span class="y">33</span><span class="m"><b>Delhi, 1973.</b> J&amp;K were bowled out for 75, and Delhi made 330. He bowled 33 overs and took four of the seven wickets. Four days later he was playing again.</span></li>
         <li><span class="y">37</span><span class="m"><b>Patiala, 1975.</b> Captain now, he bowled 37 overs in Punjab's innings. J&amp;K were 129 behind and saved the match, and his brother Farook made the state's first hundred.</span></li>
       </ol>
-      <h3 class="cap">Every wicket he took, season by season</h3>
-      <ol class="balls" aria-label="Mohi-ud-Din's wickets in each season"><li><span>1961–62</span><i aria-hidden="true"></i><b>0</b></li><li><span>1963–64</span><i aria-hidden="true"><u></u></i><b>1</b></li><li><span>1964–65</span><i aria-hidden="true"><u></u></i><b>1</b></li><li><span>1965–66</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>13</b></li><li><span>1966–67</span><i aria-hidden="true"><u></u></i><b>1</b></li><li><span>1968–69</span><i aria-hidden="true"><u></u><u></u><u></u><u></u></i><b>4</b></li><li><span>1969–70</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>18</b></li><li><span>1970–71</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>16</b></li><li><span>1972–73</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>7</b></li><li><span>1973–74</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>12</b></li><li><span>1974–75</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>8</b></li><li><span>1975–76</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i><b>8</b></li><li><span>1976–77</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u></i><b>5</b></li><li><span>1977–78</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u></i><b>5</b></li><li><span>1978–79</span><i aria-hidden="true"><u></u><u></u><u></u></i><b>3</b></li><li><span>1979–80</span><i aria-hidden="true"><u></u></i><b>1</b></li></ol>
-      <div class="hb">
-        <div>
-          <h3>18 wickets in 18 days</h3>
-          <button type="button" data-m="1970-01-16"><span class="y">16 Jan</span><span class="nm">v Punjab</span><span class="fg">6–92</span><span class="vs">Patiala, 1970. The best figures of his career.</span></button>
-          <button type="button" data-m="1970-01-23"><span class="y">23 Jan</span><span class="nm">v Railways</span><span class="fg">4–8</span><span class="vs">Delhi. In five overs.</span></button>
-          <button type="button" data-m="1970-01-27"><span class="y">27 Jan</span><span class="nm">v Delhi</span><span class="fg">5–115</span><span class="vs">Delhi. Five of the seven to fall.</span></button>
-          <button type="button" data-m="1970-01-31"><span class="y">31 Jan</span><span class="nm">v Services</span><span class="fg">3–107</span><span class="vs">Delhi. 36 overs, all three leg-before.</span></button>
-          <p class="after">39 wickets fell to J&amp;K in those four matches. 18 were his.</p>
-          <h3 class="nx">With the bat</h3>
-          <button type="button" data-m="1964-10-09"><span class="y">1964</span><span class="nm">v Services</span><span class="fg">82 &amp; 63*</span><span class="vs">Srinagar. Opened twice, out once.</span></button>
-          <button type="button" data-m="1972-10-08"><span class="y">1972</span><span class="nm">v Delhi</span><span class="fg">59</span><span class="vs">Srinagar. Captain, and top score in the innings.</span></button>
-          <button type="button" data-m="1977-12-14"><span class="y">1977</span><span class="nm">v Delhi</span><span class="fg">64</span><span class="vs">Feroz Shah Kotla, sixteen years after his debut there.</span></button>
-        </div>
-        <div>
-          <h3>Eight Test players he got out</h3>
-          <button type="button" data-m="1965-12-09"><span class="y">1965</span><span class="nm">Vijay Mehra</span><span class="fg"></span><span class="vs">Leg-before, Delhi</span></button>
-          <button type="button" data-m="1965-12-09"><span class="y">1965</span><span class="nm">Ramesh Saxena</span><span class="fg"></span><span class="vs">Stumped, Delhi</span></button>
-          <button type="button" data-m="1970-10-09"><span class="y">1970</span><span class="nm">Bishan Bedi</span><span class="fg"></span><span class="vs">Leg-before, Srinagar</span></button>
-          <button type="button" data-m="1972-10-13"><span class="y">1972</span><span class="nm">Surinder Amarnath</span><span class="fg"></span><span class="vs">Leg-before, Jammu</span></button>
-          <button type="button" data-m="1975-11-19"><span class="y">1975</span><span class="nm">Arun Lal</span><span class="fg"></span><span class="vs">Leg-before, Delhi</span></button>
-          <button type="button" data-m="1976-10-03"><span class="y">1976</span><span class="nm">Kapil Dev</span><span class="fg"></span><span class="vs">Leg-before, Jammu. For nought.</span></button>
-          <button type="button" data-m="1978-11-08"><span class="y">1978</span><span class="nm">Madan Lal</span><span class="fg"></span><span class="vs">Leg-before, Jammu. The fifth time.</span></button>
-          <button type="button" data-m="1979-11-09"><span class="y">1979</span><span class="nm">Kirti Azad</span><span class="fg"></span><span class="vs">Caught, Feroz Shah Kotla. His last wicket.</span></button>
-        </div>
-      </div>
-      <p class="lede end">The first win came in December 1982, three years after his last match. Farook was in the side. <b>Mohi-ud-Din had already given the side eighteen years.</b></p>
-      <p class="after">A brother was beside him in 26 of the 68: Farook in 19, Muzaffar in 9, Mushtaq in one.</p>
+      <p class="lede end">J&amp;K lost 61 of his 68 matches and drew the other seven. The first win came three years after his last. <b>He picked up the ball and came back, for eighteen years.</b></p>
+      <p class="after"><a href="#best">His best days, and the Test players he got out</a></p>
     </div>
   </section>
 
@@ -694,6 +675,93 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
     </div>
   </section>
 
+  <section class="room black" id="hundred">
+    <div class="wrap">
+      <p class="sm">Patiala, November 1975</p>
+      <h2>The hundred, as Farook tells it</h2>
+      <ol class="road tea">
+        <li><span class="y">0</span><span class="m"><b>Out first ball.</b> J&amp;K were 129 behind Punjab, and low. Mohi-ud-Din, the captain, and Abdul Rauf made a plan: stay in, and save the match.</span></li>
+        <li><span class="y">87</span><span class="m"><b>The stand with Rauf.</b> Four wickets were down. Out in the middle, the senior man gave him an order: “This time, finish your hundred. Don't let it go.”</span></li>
+        <li><span class="y">97</span><span class="m"><b>Tea.</b> A team-mate handed him a cup. Nerves took over, and all of it went down his clothes.</span></li>
+        <li><span class="y">97</span><span class="m"><b>Still.</b> Three overs, not one run. Punjab had packed the off side and kept bowling there.</span></li>
+        <li><span class="y">101</span><span class="m"><b>Four.</b> He took a ball from outside off stump and hit it over mid&#8209;wicket.</span></li>
+        <li><span class="y">123</span><span class="m"><b>Up on their shoulders.</b> Players and spectators ran on, hugged him and carried him round the ground. It lasted ten minutes, he says.</span></li>
+      </ol>
+      <p class="after">Translated and told in our words from <b>Farook's own account</b> on Humayun Qaisar's YouTube channel, 2022.</p>
+      <h3 class="cap">All 123 of them</h3>
+      <div class="runs" role="img" aria-label="18 fours, and 51 other runs"><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div>
+      <p class="after"><b>18 fours, in gold, made 72 of the runs.</b> The other 51 are beside them. The scorecard does not give the order they came in.</p>
+      <article class="slip agree"><p class="wh">What the scorecard says</p><div class="l"><b>F Mirza</b><span>c Balbir Singh b Benjamin</span><i>123</i></div><p>287 minutes, 18 fours. The stand was 87. Punjab needed 139 and were 46 for 3 when time ran out. It says nothing about the tea.</p><button type="button" data-m="1975-11-07">Open the match</button><a href="https://www.youtube.com/watch?v=t_muO5kqZYc" target="_blank" rel="noopener">Watch Farook tell it</a></article>
+    </div>
+  </section>
+
+  <section class="room" id="wall">
+    <div class="wrap">
+      <p class="sm">Waiting to be hung</p>
+      <h2>The family wall</h2>
+      <p class="lede">One photograph is up. Eight places are waiting. <b>Which one is in your drawer?</b></p>
+      <div class="hang">
+        <figure class="photo first"><img src="portrait.jpg" width="848" height="404" alt="Black-and-white photograph from the seventies: young Farook Mirza, with a moustache and open-collared white shirt, standing between a cricketer in a turban and an army officer."><figcaption>Farook Mirza, centre. Kashmir, the seventies. From the family album.</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14v40M32 14v40M44 14v40M18 12h13M33 12h13"/></svg></div><figcaption><b>Mohi-ud-Din</b>With the ball, any year from 1961 to 1979.</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 8l-9 12M38 17l5 4M32 22l9 7-18 26q-6 2-9-1t-1-7z"/></svg></div><figcaption><b>Muzaffar</b>In whites, some time from 1970 to 1978.</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20"/><path d="M25 13q9 19 0 38M39 13q-9 19 0 38"/></svg></div><figcaption><b>Mushtaq</b>The leg-spinner, in 1978 or 1979.</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="14" cy="24" r="6"/><circle cx="32" cy="20" r="6"/><circle cx="50" cy="24" r="6"/><path d="M5 50q0-15 9-15t9 15M23 48q0-17 9-17t9 17M41 50q0-15 9-15t9 15"/></svg></div><figcaption><b>Three in one XI</b>Mohi-ud-Din, Muzaffar and Farook. Delhi, 1974.</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="10" cy="24" r="5"/><circle cx="25" cy="20" r="5"/><circle cx="40" cy="20" r="5"/><circle cx="54" cy="24" r="5"/><path d="M3 48q0-14 7-14t7 14M18 46q0-16 7-16t7 16M33 46q0-16 7-16t7 16M47 48q0-14 7-14t7 14"/></svg></div><figcaption><b>All four together</b>On a field or round a table. Any year at all.</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 52h52M10 52V34l22-14 22 14v18M10 40h44M20 52V40M32 52V40M44 52V40M32 20V8l9 4-9 4"/></svg></div><figcaption><b>The family at the ground</b>They came to watch. Who had the camera?</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 40q0-22 21-22t21 22zM52 40q8 0 9 6-14-3-29-6M31 18v-4M31 18q-9 8-9 22M31 18q9 8 9 22"/></svg></div><figcaption><b>Amateurs Cricket Club</b>A team photograph, a cap, a page of a scorebook.</figcaption></figure>
+        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 44V34q1-4 9-5l7-9q2-2 6-2h13q4 0 7 4l5 7q8 1 8 6v9h-6M17 44h28M5 44h2M24 29h27M36 18v11"/><circle cx="12" cy="45" r="5"/><circle cx="50" cy="45" r="5"/></svg></div><figcaption><b>The Ambassador</b>The car Mohi-ud-Din drove the team in, as the Sports Council's book tells it.</figcaption></figure>
+      </div>
+      <h3 class="cap">Found one?</h3>
+      <ol class="how">
+        <li><b>Lay it flat in daylight.</b> Take its picture from straight above, with no flash.</li>
+        <li><b>Turn it over.</b> If anything is written on the back, take that too.</li>
+        <li><b>Say who, where and when.</b> A guess is welcome. Just say it is a guess.</li>
+        <li><b>Send it to whoever sent you this page.</b> Anyone can open this website, so check that the people in the picture are happy to be seen.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="room wood" id="films">
+    <div class="wrap">
+      <p class="sm">From the family</p>
+      <h2>Films, and two scenes imagined</h2>
+      <div class="album">
+        <figure class="photo"><img src="hundred.jpg" width="1500" height="837" alt="A batsman in whites and glasses raises his bat as fielders applaud, a scoreboard and pavilion behind him."><figcaption>The hundred at Patiala, imagined with AI from his photographs.</figcaption></figure>
+        <figure class="photo"><img src="catch.jpg" width="1500" height="837" alt="A fielder in whites and glasses at full stretch, diving low with both hands under the ball."><figcaption>Farook's catch to remove Kim Hughes, as he tells it. Imagined with AI from his photographs.</figcaption></figure>
+      </div>
+      <div class="films">
+        <div><video controls playsinline preload="metadata" poster="poster.jpg" src="dr-farook-mirza.mp4"></video><h3>Cricketer, captain, doctor</h3><p>Farook tells his story. One minute. His voice was made with AI from his own recordings. The Kim Hughes catch is as Farook tells it: the real scorecard names no fielder.</p></div>
+        <div><video controls playsinline preload="metadata" poster="hero.jpg" src="film.mp4"></video><h3>For Chachu</h3><p>The first short film. 50 seconds. The colour cricket scenes were imagined with AI.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="room" id="record">
+    <div class="wrap">
+      <p class="sm">Every match, 1961 to 1983</p>
+      <h2>The full record</h2>
+      <p class="lede">All 79 matches, the men who played beside them, and the stories.</p>
+      <button type="button" class="go-walk rec-go" id="recgo" aria-expanded="false" aria-controls="full">Open the full record</button>
+      <ul class="inside">
+        <li><a href="#run">Every match</a></li>
+        <li><a href="#best">Mohi-ud-Din, his best days</a></li>
+        <li><a href="#together">Three in one XI</a></li>
+        <li><a href="#club">Amateurs Cricket Club</a></li>
+        <li><a href="#people">The men beside them</a></li>
+        <li><a href="#grounds">The grounds</a></li>
+        <li><a href="#stories">The stories</a></li>
+        <li><a href="#honours">The honours board</a></li>
+        <li><a href="#records">The records</a></li>
+        <li><a href="#lines">Ten lines</a></li>
+        <li><a href="#udhampur">The first win</a></li>
+        <li><a href="#road">The long road</a></li>
+        <li><a href="#print">In print</a></li>
+        <li><a href="#ask">For the brothers to settle</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <div id="full" hidden>
   <section class="room" id="run">
     <div class="wrap">
       <p class="sm">12 November 1963 to 11 November 1980</p>
@@ -722,6 +790,39 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
         </div>
         <aside class="card" id="card" aria-live="polite" aria-label="Selected match"></aside>
       </div>
+    </div>
+  </section>
+
+  <section class="room black" id="best">
+    <div class="wrap">
+      <p class="sm">Mohi-ud-Din</p>
+      <h2>His best days</h2>
+      <div class="hb">
+        <div>
+          <h3>18 wickets in 18 days</h3>
+          <button type="button" data-m="1970-01-16"><span class="y">16 Jan</span><span class="nm">v Punjab</span><span class="fg">6–92</span><span class="vs">Patiala, 1970. The best figures of his career.</span></button>
+          <button type="button" data-m="1970-01-23"><span class="y">23 Jan</span><span class="nm">v Railways</span><span class="fg">4–8</span><span class="vs">Delhi. In five overs.</span></button>
+          <button type="button" data-m="1970-01-27"><span class="y">27 Jan</span><span class="nm">v Delhi</span><span class="fg">5–115</span><span class="vs">Delhi. Five of the seven to fall.</span></button>
+          <button type="button" data-m="1970-01-31"><span class="y">31 Jan</span><span class="nm">v Services</span><span class="fg">3–107</span><span class="vs">Delhi. 36 overs, all three leg-before.</span></button>
+          <p class="after">39 wickets fell to J&amp;K in those four matches. 18 were his.</p>
+          <h3 class="nx">With the bat</h3>
+          <button type="button" data-m="1964-10-09"><span class="y">1964</span><span class="nm">v Services</span><span class="fg">82 &amp; 63*</span><span class="vs">Srinagar. Opened twice, out once.</span></button>
+          <button type="button" data-m="1972-10-08"><span class="y">1972</span><span class="nm">v Delhi</span><span class="fg">59</span><span class="vs">Srinagar. Captain, and top score in the innings.</span></button>
+          <button type="button" data-m="1977-12-14"><span class="y">1977</span><span class="nm">v Delhi</span><span class="fg">64</span><span class="vs">Feroz Shah Kotla, sixteen years after his debut there.</span></button>
+        </div>
+        <div>
+          <h3>Eight Test players he got out</h3>
+          <button type="button" data-m="1965-12-09"><span class="y">1965</span><span class="nm">Vijay Mehra</span><span class="fg"></span><span class="vs">Leg-before, Delhi</span></button>
+          <button type="button" data-m="1965-12-09"><span class="y">1965</span><span class="nm">Ramesh Saxena</span><span class="fg"></span><span class="vs">Stumped, Delhi</span></button>
+          <button type="button" data-m="1970-10-09"><span class="y">1970</span><span class="nm">Bishan Bedi</span><span class="fg"></span><span class="vs">Leg-before, Srinagar</span></button>
+          <button type="button" data-m="1972-10-13"><span class="y">1972</span><span class="nm">Surinder Amarnath</span><span class="fg"></span><span class="vs">Leg-before, Jammu</span></button>
+          <button type="button" data-m="1975-11-19"><span class="y">1975</span><span class="nm">Arun Lal</span><span class="fg"></span><span class="vs">Leg-before, Delhi</span></button>
+          <button type="button" data-m="1976-10-03"><span class="y">1976</span><span class="nm">Kapil Dev</span><span class="fg"></span><span class="vs">Leg-before, Jammu. For nought.</span></button>
+          <button type="button" data-m="1978-11-08"><span class="y">1978</span><span class="nm">Madan Lal</span><span class="fg"></span><span class="vs">Leg-before, Jammu. The fifth time.</span></button>
+          <button type="button" data-m="1979-11-09"><span class="y">1979</span><span class="nm">Kirti Azad</span><span class="fg"></span><span class="vs">Caught, Feroz Shah Kotla. His last wicket.</span></button>
+        </div>
+      </div>
+      <p class="after">A brother was beside him in 26 of the 68: Farook in 19, Muzaffar in 9, Mushtaq in one.</p>
     </div>
   </section>
 
@@ -796,26 +897,6 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
       <div class="deck" id="tales"></div>
       <div class="step"><button class="btn" type="button" id="sprev" disabled>Previous</button><span id="spos"></span><button class="btn" type="button" id="snext">Next story</button></div>
       <p class="after">Told by Avtar Mota in <a href="http://autarmota.blogspot.com/2012/09/cricket-and-kashmir.html">Chinar Shade</a> and by the <a href="https://kashmirobserver.net/2015/12/28/the-ranji-road-of-jk/">Kashmir Observer</a>, in our words.</p>
-    </div>
-  </section>
-
-  <section class="room black" id="hundred">
-    <div class="wrap">
-      <p class="sm">Patiala, November 1975</p>
-      <h2>The hundred, as Farook tells it</h2>
-      <ol class="road tea">
-        <li><span class="y">0</span><span class="m"><b>Out first ball.</b> J&amp;K were 129 behind Punjab, and low. Mohi-ud-Din, the captain, and Abdul Rauf made a plan: stay in, and save the match.</span></li>
-        <li><span class="y">87</span><span class="m"><b>The stand with Rauf.</b> Four wickets were down. Out in the middle, the senior man gave him an order: “This time, finish your hundred. Don't let it go.”</span></li>
-        <li><span class="y">97</span><span class="m"><b>Tea.</b> A team-mate handed him a cup. Nerves took over, and all of it went down his clothes.</span></li>
-        <li><span class="y">97</span><span class="m"><b>Still.</b> Three overs, not one run. Punjab had packed the off side and kept bowling there.</span></li>
-        <li><span class="y">101</span><span class="m"><b>Four.</b> He took a ball from outside off stump and hit it over mid&#8209;wicket.</span></li>
-        <li><span class="y">123</span><span class="m"><b>Up on their shoulders.</b> Players and spectators ran on, hugged him and carried him round the ground. It lasted ten minutes, he says.</span></li>
-      </ol>
-      <p class="after">Translated and told in our words from <b>Farook's own account</b> on Humayun Qaisar's YouTube channel, 2022.</p>
-      <h3 class="cap">All 123 of them</h3>
-      <div class="runs" role="img" aria-label="18 fours, and 51 other runs"><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><i><u></u><u></u><u></u><u></u></i><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div>
-      <p class="after"><b>18 fours, in gold, made 72 of the runs.</b> The other 51 are beside them. The scorecard does not give the order they came in.</p>
-      <article class="slip agree"><p class="wh">What the scorecard says</p><div class="l"><b>F Mirza</b><span>c Balbir Singh b Benjamin</span><i>123</i></div><p>287 minutes, 18 fours. The stand was 87. Punjab needed 139 and were 46 for 3 when time ran out. It says nothing about the tea.</p><button type="button" data-m="1975-11-07">Open the match</button><a href="https://www.youtube.com/watch?v=t_muO5kqZYc" target="_blank" rel="noopener">Watch Farook tell it</a></article>
     </div>
   </section>
 
@@ -952,47 +1033,6 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
     </div>
   </section>
 
-  <section class="room" id="wall">
-    <div class="wrap">
-      <p class="sm">Waiting to be hung</p>
-      <h2>The family wall</h2>
-      <p class="lede">One photograph is up. Eight places are waiting. <b>Which one is in your drawer?</b></p>
-      <div class="hang">
-        <figure class="photo first"><img src="portrait.jpg" width="848" height="404" alt="Black-and-white photograph from the seventies: young Farook Mirza, with a moustache and open-collared white shirt, standing between a cricketer in a turban and an army officer."><figcaption>Farook Mirza, centre. Kashmir, the seventies. From the family album.</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14v40M32 14v40M44 14v40M18 12h13M33 12h13"/></svg></div><figcaption><b>Mohi-ud-Din</b>With the ball, any year from 1961 to 1979.</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 8l-9 12M38 17l5 4M32 22l9 7-18 26q-6 2-9-1t-1-7z"/></svg></div><figcaption><b>Muzaffar</b>In whites, some time from 1970 to 1978.</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20"/><path d="M25 13q9 19 0 38M39 13q-9 19 0 38"/></svg></div><figcaption><b>Mushtaq</b>The leg-spinner, in 1978 or 1979.</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="14" cy="24" r="6"/><circle cx="32" cy="20" r="6"/><circle cx="50" cy="24" r="6"/><path d="M5 50q0-15 9-15t9 15M23 48q0-17 9-17t9 17M41 50q0-15 9-15t9 15"/></svg></div><figcaption><b>Three in one XI</b>Mohi-ud-Din, Muzaffar and Farook. Delhi, 1974.</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="10" cy="24" r="5"/><circle cx="25" cy="20" r="5"/><circle cx="40" cy="20" r="5"/><circle cx="54" cy="24" r="5"/><path d="M3 48q0-14 7-14t7 14M18 46q0-16 7-16t7 16M33 46q0-16 7-16t7 16M47 48q0-14 7-14t7 14"/></svg></div><figcaption><b>All four together</b>On a field or round a table. Any year at all.</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 52h52M10 52V34l22-14 22 14v18M10 40h44M20 52V40M32 52V40M44 52V40M32 20V8l9 4-9 4"/></svg></div><figcaption><b>The family at the ground</b>They came to watch. Who had the camera?</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 40q0-22 21-22t21 22zM52 40q8 0 9 6-14-3-29-6M31 18v-4M31 18q-9 8-9 22M31 18q9 8 9 22"/></svg></div><figcaption><b>Amateurs Cricket Club</b>A team photograph, a cap, a page of a scorebook.</figcaption></figure>
-        <figure class="gap"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 44V34q1-4 9-5l7-9q2-2 6-2h13q4 0 7 4l5 7q8 1 8 6v9h-6M17 44h28M5 44h2M24 29h27M36 18v11"/><circle cx="12" cy="45" r="5"/><circle cx="50" cy="45" r="5"/></svg></div><figcaption><b>The Ambassador</b>The car Mohi-ud-Din drove the team in, as the Sports Council's book tells it.</figcaption></figure>
-      </div>
-      <h3 class="cap">Found one?</h3>
-      <ol class="how">
-        <li><b>Lay it flat in daylight.</b> Take its picture from straight above, with no flash.</li>
-        <li><b>Turn it over.</b> If anything is written on the back, take that too.</li>
-        <li><b>Say who, where and when.</b> A guess is welcome. Just say it is a guess.</li>
-        <li><b>Send it to whoever sent you this page.</b> Anyone can open this website, so check that the people in the picture are happy to be seen.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="room wood" id="films">
-    <div class="wrap">
-      <p class="sm">From the family</p>
-      <h2>Films, and two scenes imagined</h2>
-      <div class="album">
-        <figure class="photo"><img src="hundred.jpg" width="1500" height="837" alt="A batsman in whites and glasses raises his bat as fielders applaud, a scoreboard and pavilion behind him."><figcaption>The hundred at Patiala, imagined with AI from his photographs.</figcaption></figure>
-        <figure class="photo"><img src="catch.jpg" width="1500" height="837" alt="A fielder in whites and glasses at full stretch, diving low with both hands under the ball."><figcaption>Farook's catch to remove Kim Hughes, as he tells it. Imagined with AI from his photographs.</figcaption></figure>
-      </div>
-      <div class="films">
-        <div><video controls playsinline preload="metadata" poster="poster.jpg" src="dr-farook-mirza.mp4"></video><h3>Cricketer, captain, doctor</h3><p>Farook tells his story. One minute. His voice was made with AI from his own recordings. The Kim Hughes catch is as Farook tells it: the real scorecard names no fielder.</p></div>
-        <div><video controls playsinline preload="metadata" poster="hero.jpg" src="film.mp4"></video><h3>For Chachu</h3><p>The first short film. 50 seconds. The colour cricket scenes were imagined with AI.</p></div>
-      </div>
-    </div>
-  </section>
-
   <section class="room" id="ask">
     <div class="wrap">
       <p class="sm">Still open</p>
@@ -1008,6 +1048,8 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
       </ul>
     </div>
   </section>
+  <p class="wrap shut"><button type="button" class="btn" id="recshut">Close the full record</button></p>
+  </div>
 </main>
 
 <footer class="wrap foot">
@@ -1083,10 +1125,22 @@ h3.cap{font:700 clamp(21px,2.6vw,27px)/1.2 var(--board);color:var(--gold-hi);mar
     if(k<0){const ix=byId.get(sel).ix;k=L.findIndex(x=>x.ix>ix);if(d<0)k=(k<0?L.length:k)-1;else if(k<0)return}else k+=d;
     if(L[k]){pick(L[k].i);ensure()}}
   /* opening a match from elsewhere adds a step to the history, so the phone's Back button returns too */
-  const push=s=>{try{if(!(history.state&&history.state[s]))history.pushState({[s]:1},'')}catch(e){}};
-  function leave(b){back=ret=b;push('mz')}
+  /* the full record opens for any link or match inside it, and Back undoes each step */
+  const full=$('#full'),recgo=$('#recgo');
+  function setFull(o){if(full.hidden!==o)return;full.hidden=!o;recgo.setAttribute('aria-expanded',o);recgo.textContent=o?'Close the full record':'Open the full record';
+    $$('#links [data-deep]').forEach(a=>a.hidden=!o);dispatchEvent(new Event('resize'))}
+  const goTo=(e,b)=>e.scrollIntoView({behavior:b||smooth,block:'start'});
+  const push=s=>{try{const h=history.state||{};if(!h[s])history.pushState({...h,fr:full.hidden?0:1,[s]:1},'')}catch(e){}};
+  const moved=()=>{back=ret=null;try{history.pushState({fr:full.hidden?0:1},'')}catch(e){}};
+  function leave(b){back=ret=b;setFull(true);push('mz')}
+  recgo.addEventListener('click',()=>{const o=full.hidden;setFull(o);moved();if(o)goTo($('#run'))});
+  $('#recshut').addEventListener('click',()=>{setFull(false);moved();goTo($('#record'),'auto')});
+  $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const to=$(a.getAttribute('href'));if(!to)return;e.preventDefault();if(full.contains(to))setFull(true);moved();goTo(to)}));
+  {const h=history.state||{};let to=null;try{to=location.hash.length>1&&$(location.hash)}catch(e){}
+    if(h.mz||h.wk)try{history.replaceState({fr:h.fr},'')}catch(e){}
+    if(h.fr)setFull(true);else if(to&&full.contains(to)){setFull(true);goTo(to,'auto')}}
   function comeBack(from){back=ret=null;render(byId.get(sel));scrollTo({top:from.getBoundingClientRect().top+scrollY-innerHeight*.45,behavior:smooth});from.focus({preventScroll:true})}
-  addEventListener('popstate',e=>{const s=e.state||{};if($('#walk').open&&!s.wk){$('#walk').close();return}if(ret&&!s.mz&&!s.wk){const f=ret;requestAnimationFrame(()=>comeBack(f))}});
+  addEventListener('popstate',e=>{const s=e.state||{};if($('#walk').open&&!s.wk){$('#walk').close();return}if(ret&&!s.mz){const f=ret;setFull(!!s.fr||full.contains(f));requestAnimationFrame(()=>comeBack(f))}else setFull(!!s.fr)});
   function render(x){
     card.textContent='';
     if(back){const b=el('button','mc-back','‹ Back to where you were'),from=back;b.type='button';card.append(b);
